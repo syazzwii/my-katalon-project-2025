@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0118_verify_investment_ut_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>24ef056e-2d35-4f40-815f-9a6473635929</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0093_verify_auto_financing_pbr_for_all_companies_with_T_and_T_1_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2913a60a-276b-415c-96bd-0b5bcbcdaa87</testCaseGuid>
+</TestCaseEntity>

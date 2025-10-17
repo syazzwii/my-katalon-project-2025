@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0122_verify_auto_financing_pbr_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e1afee5f-5431-467e-a767-ea7bf447a31f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0094_verify_auto_financing_pbr_for_open_tagging_with_T_and_T_1_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c1089b8e-42a9-47ba-a16c-58bfdca90e44</testCaseGuid>
+</TestCaseEntity>

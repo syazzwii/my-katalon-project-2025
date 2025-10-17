@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0124_verify_auto_financing_fs_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1a33b462-dc50-4a09-83cd-db130e7ae4f1</testCaseGuid>
+</TestCaseEntity>

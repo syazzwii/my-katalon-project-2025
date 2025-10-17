@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0042_verify_investment_ut_fund_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c331efdc-b99e-4338-87d6-ddb2f4338ba6</testCaseGuid>
+</TestCaseEntity>

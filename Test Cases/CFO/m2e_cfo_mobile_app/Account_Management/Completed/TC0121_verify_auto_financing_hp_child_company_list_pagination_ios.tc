@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0121_verify_auto_financing_hp_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ad11ec64-7aeb-4c03-9a6a-e6c311efe3aa</testCaseGuid>
+</TestCaseEntity>

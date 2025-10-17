@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0126_verify_trade_financing_imp_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>37e4096b-4031-4a85-bcaa-fad4358b2d3d</testCaseGuid>
+</TestCaseEntity>

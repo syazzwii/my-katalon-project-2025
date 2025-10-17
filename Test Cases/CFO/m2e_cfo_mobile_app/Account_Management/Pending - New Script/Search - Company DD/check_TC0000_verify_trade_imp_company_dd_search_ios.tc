@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>check_TC0000_verify_trade_imp_company_dd_search_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1bb649f8-1199-4677-9e27-b7610e442fc4</testCaseGuid>
+</TestCaseEntity>

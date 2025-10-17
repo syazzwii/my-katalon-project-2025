@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0128_verify_trade_financing_guarantee_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1d624e4-5629-4314-bce8-0245fd1cdcc4</testCaseGuid>
+</TestCaseEntity>

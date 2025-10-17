@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0089_verify_auto_financing_bd_individual_acc_details_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8fe0929e-7e1d-445b-9eee-214bfec1e9f4</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0062_verify_trade_guarantee_for_all_companies_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>db375fa8-8158-47ed-b563-4e0f9effb877</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0009_verify_loanfinancing_od_for_all_companies_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>391bb90a-d9f6-4d90-bc45-824306447090</testCaseGuid>
+</TestCaseEntity>

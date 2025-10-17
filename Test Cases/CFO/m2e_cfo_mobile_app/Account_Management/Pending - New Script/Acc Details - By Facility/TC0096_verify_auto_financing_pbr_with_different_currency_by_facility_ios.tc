@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0096_verify_auto_financing_pbr_with_different_currency_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2aa0f3c4-dce9-49ed-8aa3-829996911353</testCaseGuid>
+</TestCaseEntity>

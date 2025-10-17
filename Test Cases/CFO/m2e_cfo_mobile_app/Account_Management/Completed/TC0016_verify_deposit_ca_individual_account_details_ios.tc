@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0016_verify_deposit_ca_individual_account_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5d031870-a372-4f17-83b7-c4a83853d652</testCaseGuid>
+</TestCaseEntity>

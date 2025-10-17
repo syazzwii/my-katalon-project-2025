@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0027_verify_auto_financing_fs_for_all_companies_with_T_and_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1baebc46-186a-44e1-a882-26feae0d826b</testCaseGuid>
+</TestCaseEntity>

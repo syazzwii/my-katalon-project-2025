@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0108_verify_auto_financing_bd_company_dd_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ba7c8a5-5b5e-4183-b625-7d32034a551d</testCaseGuid>
+</TestCaseEntity>

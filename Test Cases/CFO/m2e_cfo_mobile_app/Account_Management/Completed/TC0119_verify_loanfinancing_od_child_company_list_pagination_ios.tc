@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0119_verify_loanfinancing_od_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4e448f22-de76-47ba-a7a5-b721eecbc9d1</testCaseGuid>
+</TestCaseEntity>

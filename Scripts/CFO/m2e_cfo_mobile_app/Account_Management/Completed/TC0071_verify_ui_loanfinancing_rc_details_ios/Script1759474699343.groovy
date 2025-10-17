@@ -1,0 +1,46 @@
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling
+import com.mb.convergence.cfo.mobile.HomePage
+import com.mb.convergence.util.DataUtils as DataUtils
+import com.mb.convergence.cfo.mobile.accountmanagement.AutoFinancingPage as AutoFinancingPage
+import com.mb.convergence.cfo.mobile.accountmanagement.DepositPage as DepositPage
+
+Map enterprise_details = DataUtils.getUserData1('LOANS_FINANCING_RC_MOBILE')
+
+Map languageMap = DataUtils.loadLanguageData()
+
+Map enterprise_userdata = ((enterprise_details.get('COMPANY_DETAILS')) as List).get(0)
+
+List enterprise_account_userdata = enterprise_details.get('LOANS_FINANCE_RC')
+
+'Login with PIN flow'
+Mobile.callTestCase(findTestCase('Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow'), [:], FailureHandling.STOP_ON_FAILURE)
+
+HomePage.verify_loans_financing(languageMap.get('LOANS_FINANCING'))
+
+HomePage.click_loans_financing(languageMap.get('LOANS_FINANCING'))
+
+HomePage.verify_term_loans_financing(languageMap.get('REVOLVING_CREDIT'))
+
+HomePage.verify_current_account_no_of_account(enterprise_account_userdata, languageMap.get('REVOLVING_CREDIT'))
+
+HomePage.verify_current_account_ledger_balance(languageMap.get('REVOLVING_CREDIT'), languageMap.get('OUTSTANDING_BALANCE'))
+
+HomePage.verify_amount_sub_accounts_in_overview_list(languageMap.get('REVOLVING_CREDIT'), enterprise_account_userdata, 'account_outstanding_balance', enterprise_userdata.get('sub_account_selection'))
+
+HomePage.verify_overdraft_date(languageMap.get('REVOLVING_CREDIT'))
+
+HomePage.click_overview_sub_account_selection(enterprise_userdata.get('account_selection'), enterprise_userdata.get('sub_account_selection'))
+
+DepositPage.verify_header_of_deposit_ca(languageMap.get('LOANS_FINANCING'))
+
+DepositPage.verify_list_of_company_button_default(languageMap.get('COMPANY'), languageMap.get('ALL_COMPANIES'))
+
+DepositPage.verify_toggle_reminder_message(languageMap.get('THE_DATA_PRESENTED_IS_ACCURATE_AS_OF'))
+
+DepositPage.verify_consolidated_ledger_balance_in_deposit_ca_page(enterprise_account_userdata, 'consolidated_drawdown_amount', languageMap.get('CONSOLIDATED_DRAWDOWN_AMOUNT'))
+
+DepositPage.verify_consolidated_available_balance_in_deposit_ca_page(enterprise_account_userdata, 'consolidated_outstanding_balance', languageMap.get('CONSOLIDATED_OUTSTANDING_BALANCE'))
+

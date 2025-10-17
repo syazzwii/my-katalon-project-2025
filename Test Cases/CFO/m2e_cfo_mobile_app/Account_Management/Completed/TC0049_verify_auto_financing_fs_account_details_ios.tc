@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0049_verify_auto_financing_fs_account_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>deae89c3-7f1a-4e5e-944c-e84d9b3a3942</testCaseGuid>
+</TestCaseEntity>

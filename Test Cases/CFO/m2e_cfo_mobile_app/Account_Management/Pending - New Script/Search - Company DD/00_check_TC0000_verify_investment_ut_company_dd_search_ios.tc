@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>00_check_TC0000_verify_investment_ut_company_dd_search_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59c46c32-c18e-421f-89c6-ff71d1edcee7</testCaseGuid>
+</TestCaseEntity>

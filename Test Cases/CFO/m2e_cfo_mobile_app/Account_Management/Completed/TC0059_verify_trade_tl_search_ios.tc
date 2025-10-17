@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0059_verify_trade_tl_search_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>311664f6-b0d4-4480-ae6a-bc866fae3f37</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0011_verify_deposit_ca_search_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e95a292f-e5eb-45ef-b111-e4083099a07b</testCaseGuid>
+</TestCaseEntity>

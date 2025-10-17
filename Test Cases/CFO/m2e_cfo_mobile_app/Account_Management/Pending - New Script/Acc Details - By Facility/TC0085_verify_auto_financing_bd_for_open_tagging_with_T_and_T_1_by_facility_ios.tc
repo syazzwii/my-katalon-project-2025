@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0085_verify_auto_financing_bd_for_open_tagging_with_T_and_T_1_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8ac7f406-33ec-4a5e-bf5d-1f6b54f4a984</testCaseGuid>
+</TestCaseEntity>

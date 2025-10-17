@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0007_verify_deposit_fd_for_all_companies_with_T_and_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2e090b22-4755-4e79-a784-f99bfbd74478</testCaseGuid>
+</TestCaseEntity>

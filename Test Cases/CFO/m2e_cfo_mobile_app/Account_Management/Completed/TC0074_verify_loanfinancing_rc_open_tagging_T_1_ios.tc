@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0074_verify_loanfinancing_rc_open_tagging_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7b717bae-6264-43ae-8a70-fcf2aa754710</testCaseGuid>
+</TestCaseEntity>

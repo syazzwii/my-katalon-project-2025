@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>check_TC0099_verify_auto_financing_pbr_list_acc_details_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aecf3ac0-b409-4684-8611-0f2fdfd4678e</testCaseGuid>
+</TestCaseEntity>

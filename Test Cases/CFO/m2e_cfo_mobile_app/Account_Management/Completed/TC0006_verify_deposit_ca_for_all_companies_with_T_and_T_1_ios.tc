@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0006_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>99efa696-be9c-495a-865c-ad9199de7591</testCaseGuid>
+</TestCaseEntity>

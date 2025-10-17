@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0116_verify_deposit_ca_child_company_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>84cdd59b-e65a-4351-bc5c-d1c433b8c110</testCaseGuid>
+</TestCaseEntity>

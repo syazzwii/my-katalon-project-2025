@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0052_verify_trade_export_for_all_companies_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4c78f548-9c14-47d6-9a78-1af6a5ccbdae</testCaseGuid>
+</TestCaseEntity>

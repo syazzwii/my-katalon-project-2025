@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0028_verify_auto_financing_bd_for_all_companies_with_T_and_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bbe8f049-f310-4198-9313-5f5386a769cf</testCaseGuid>
+</TestCaseEntity>

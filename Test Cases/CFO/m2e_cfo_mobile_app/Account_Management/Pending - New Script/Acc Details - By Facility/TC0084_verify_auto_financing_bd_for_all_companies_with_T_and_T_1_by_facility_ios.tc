@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0084_verify_auto_financing_bd_for_all_companies_with_T_and_T_1_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b1c670ec-10fd-4991-ac96-8f56a72fac00</testCaseGuid>
+</TestCaseEntity>

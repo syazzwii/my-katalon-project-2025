@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0053_verify_trade_export_open_tagging_T_1_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>365f8754-9e5e-400c-a0c7-acb6e40fe5db</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0018_verify_deposit_fd_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>59682fbf-7698-4598-af4d-ce5938541b1a</testCaseGuid>
+</TestCaseEntity>

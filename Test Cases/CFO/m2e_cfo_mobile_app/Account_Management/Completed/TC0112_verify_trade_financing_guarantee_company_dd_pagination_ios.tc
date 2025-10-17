@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0112_verify_trade_financing_guarantee_company_dd_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ed532166-36b9-4821-bd11-e1d5d5a21ae1</testCaseGuid>
+</TestCaseEntity>

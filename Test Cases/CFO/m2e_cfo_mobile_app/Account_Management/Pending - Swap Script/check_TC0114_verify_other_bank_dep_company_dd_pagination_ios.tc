@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>check_TC0114_verify_other_bank_dep_company_dd_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>69a72dd1-b7cb-4696-9e70-2c6c4545a1d4</testCaseGuid>
+</TestCaseEntity>

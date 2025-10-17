@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0080_verify_auto_financing_fs_with_different_currency_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>329a2d27-4e97-45e1-b6b3-7e732ebaa46b</testCaseGuid>
+</TestCaseEntity>

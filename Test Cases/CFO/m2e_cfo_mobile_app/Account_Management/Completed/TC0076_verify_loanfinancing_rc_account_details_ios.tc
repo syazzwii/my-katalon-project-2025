@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0076_verify_loanfinancing_rc_account_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3acd87e6-be76-479c-a516-28c9a7ea5345</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0022_verify_auto_financing_hp_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c14b5968-2874-4454-8a24-bcbb14fd92d7</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0082_verify_auto_financing_fs_individual_acc_details_by_facility_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4828f71d-4dc9-4abd-96e9-20128e7e3cc5</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0106_verify_auto_financing_hp_company_dd_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8a7f24d2-9bda-43c3-a53a-6a4f72527601</testCaseGuid>
+</TestCaseEntity>

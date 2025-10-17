@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>check_TC0131_verify_deposits_ca_open_tagging_acc_list_pagination_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>585f1950-bbc0-4922-9f83-9d6521153a92</testCaseGuid>
+</TestCaseEntity>

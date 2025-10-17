@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0071_verify_ui_loanfinancing_rc_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de3abcd8-186c-4603-bef0-c4d2735e6522</testCaseGuid>
+</TestCaseEntity>

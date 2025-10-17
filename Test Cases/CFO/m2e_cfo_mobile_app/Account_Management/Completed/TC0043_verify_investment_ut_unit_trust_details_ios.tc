@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0043_verify_investment_ut_unit_trust_details_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7d575ac8-3bcb-4869-ad41-68044f89fbc7</testCaseGuid>
+</TestCaseEntity>

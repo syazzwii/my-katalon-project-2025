@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0065_verify_trade_guarantee_with_different_currency_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>015af605-0109-427e-8a7a-58ef25eae05f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC0060_verify_trade_tl_with_different_currency_ios</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7f65a485-eaa1-4b61-9f94-6989009fb872</testCaseGuid>
+</TestCaseEntity>
