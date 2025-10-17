@@ -1,0 +1,470 @@
+[38;5;112m[Appium][0m Welcome to Appium v2.19.0 (REV c19f08b3e8ea46ba94bd9315c46c0dda10ead31c)
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m60080[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Attempting to load driver xcuitest...
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:60080/wd/hub
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:60080/wd/hub (only accessible from the same host)
+	http://172.20.10.4:60080/wd/hub
+	http://169.254.112.196:60080/wd/hub
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@4.2.4 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m   - xcuitest@9.10.3 (automationName 'XCUITest')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m3 ms - 200[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60043,"platformName":"IOS"}]},"desiredCapabilities":{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60043}}[39m
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'IOS'
+[38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver
+[38;5;178m[AppiumDriver@e14b][0m Appium v2.19.0 creating new XCUITestDriver (v9.10.3) session
+[38;5;178m[AppiumDriver@e14b][0m Checking BaseDriver versions for Appium and XCUITestDriver
+[38;5;178m[AppiumDriver@e14b][0m Appium's BaseDriver version is 9.18.0
+[38;5;178m[AppiumDriver@e14b][0m XCUITestDriver's BaseDriver version is 9.18.0
+[38;5;193m[XCUITestDriver@d187][0m The following provided capabilities were not recognized by this driver:
+[38;5;193m[XCUITestDriver@d187][0m   deviceId
+[38;5;193m[XCUITestDriver@d187][0m   waitForAppScript
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Session created with session id: a1e1341a-403b-44b4-a8e9-cae2a1845c4c
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Determining device to run tests on: udid: '00008130-001854493C89001C', real device: true
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Normalized platformVersion capability value '18.3.2' to '18.3'
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Using WDA path: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Using WDA agent: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m The pyidevice tool is not present in PATH. Skipping crash logs collection for real devices.
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Setting up real device
+[38;5;133m[a1e1341a][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008130-001854493C89001C on local port 60043, device port 60043
+[38;5;133m[a1e1341a][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008130-001854493C89001C:60043
+[38;5;133m[a1e1341a][0m[38;5;151m[WD Proxy][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Launching WebDriverAgent on the device
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m There is no need to perform the project cleanup. A fresh install has been detected
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Quitting and uninstalling WebDriverAgent
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m Shutting down sub-processes
+[38;5;133m[a1e1341a][0m[38;5;23m[DevCon Factory][0m Releasing connections for 00008130-001854493C89001C device on any port number
+[38;5;133m[a1e1341a][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["00008130-001854493C89001C:60043"]
+[38;5;133m[a1e1341a][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008130-001854493C89001C:60043'
+[38;5;133m[a1e1341a][0m[38;5;76m[iProxy@00008130:60043][0m The connection has been closed
+[38;5;133m[a1e1341a][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[31m500[39m [90m11169 ms - 1568[39m [90m[39m
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m2 ms - 200[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60121,"platformName":"IOS"}]},"desiredCapabilities":{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60121}}[39m
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'IOS'
+[38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver
+[38;5;178m[AppiumDriver@e14b][0m Appium v2.19.0 creating new XCUITestDriver (v9.10.3) session
+[38;5;178m[AppiumDriver@e14b][0m Checking BaseDriver versions for Appium and XCUITestDriver
+[38;5;178m[AppiumDriver@e14b][0m Appium's BaseDriver version is 9.18.0
+[38;5;178m[AppiumDriver@e14b][0m XCUITestDriver's BaseDriver version is 9.18.0
+[38;5;51m[XCUITestDriver@8d0f][0m The following provided capabilities were not recognized by this driver:
+[38;5;51m[XCUITestDriver@8d0f][0m   deviceId
+[38;5;51m[XCUITestDriver@8d0f][0m   waitForAppScript
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Session created with session id: 5b88a335-c10d-4528-b3b6-f7cb873bff6f
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Determining device to run tests on: udid: '00008130-001854493C89001C', real device: true
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Normalized platformVersion capability value '18.3.2' to '18.3'
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Using WDA path: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Using WDA agent: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m The pyidevice tool is not present in PATH. Skipping crash logs collection for real devices.
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Setting up real device
+[38;5;35m[5b88a335][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008130-001854493C89001C on local port 60121, device port 60121
+[38;5;35m[5b88a335][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008130-001854493C89001C:60121
+[38;5;35m[5b88a335][0m[38;5;151m[WD Proxy][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Launching WebDriverAgent on the device
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m There is no need to perform the project cleanup. A fresh install has been detected
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m socket hang up
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Quitting and uninstalling WebDriverAgent
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m Shutting down sub-processes
+[38;5;35m[5b88a335][0m[38;5;23m[DevCon Factory][0m Releasing connections for 00008130-001854493C89001C device on any port number
+[38;5;35m[5b88a335][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["00008130-001854493C89001C:60121"]
+[38;5;35m[5b88a335][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008130-001854493C89001C:60121'
+[38;5;35m[5b88a335][0m[38;5;189m[iProxy@00008130:60121][0m The connection has been closed
+[38;5;35m[5b88a335][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[31m500[39m [90m9605 ms - 1568[39m [90m[39m
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m6 ms - 200[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60205,"platformName":"IOS"}]},"desiredCapabilities":{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":60205}}[39m
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'IOS'
+[38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver
+[38;5;178m[AppiumDriver@e14b][0m Appium v2.19.0 creating new XCUITestDriver (v9.10.3) session
+[38;5;178m[AppiumDriver@e14b][0m Checking BaseDriver versions for Appium and XCUITestDriver
+[38;5;178m[AppiumDriver@e14b][0m Appium's BaseDriver version is 9.18.0
+[38;5;178m[AppiumDriver@e14b][0m XCUITestDriver's BaseDriver version is 9.18.0
+[38;5;85m[XCUITestDriver@d66d][0m The following provided capabilities were not recognized by this driver:
+[38;5;85m[XCUITestDriver@d66d][0m   deviceId
+[38;5;85m[XCUITestDriver@d66d][0m   waitForAppScript
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Session created with session id: 6a044fa8-05a6-4d92-95fa-36b0c99db1f0
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Determining device to run tests on: udid: '00008130-001854493C89001C', real device: true
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Normalized platformVersion capability value '18.3.2' to '18.3'
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Using WDA path: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Using WDA agent: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m The pyidevice tool is not present in PATH. Skipping crash logs collection for real devices.
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Setting up real device
+[38;5;226m[6a044fa8][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008130-001854493C89001C on local port 60205, device port 60205
+[38;5;226m[6a044fa8][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008130-001854493C89001C:60205
+[38;5;226m[6a044fa8][0m[38;5;151m[WD Proxy][0m socket hang up
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Launching WebDriverAgent on the device
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m There is no need to perform the project cleanup. A fresh install has been detected
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m socket hang up
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Quitting and uninstalling WebDriverAgent
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m Shutting down sub-processes
+[38;5;226m[6a044fa8][0m[38;5;23m[DevCon Factory][0m Releasing connections for 00008130-001854493C89001C device on any port number
+[38;5;226m[6a044fa8][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["00008130-001854493C89001C:60205"]
+[38;5;226m[6a044fa8][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008130-001854493C89001C:60205'
+[38;5;226m[6a044fa8][0m[38;5;76m[iProxy@00008130:60205][0m The connection has been closed
+[38;5;226m[6a044fa8][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[31m500[39m [90m8767 ms - 1568[39m [90m[39m
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;133m[a1e1341a][0m[38;5;193m[XCUITestDriver@d187][0m connect ECONNREFUSED 127.0.0.1:60043
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;35m[5b88a335][0m[38;5;51m[XCUITestDriver@8d0f][0m connect ECONNREFUSED 127.0.0.1:60121
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205
+[38;5;226m[6a044fa8][0m[38;5;85m[XCUITestDriver@d66d][0m connect ECONNREFUSED 127.0.0.1:60205

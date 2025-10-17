@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS0040" time="420.473" tests="1" failures="0" errors="0">
+   <testsuite name="TS0040" tests="1" failures="0" errors="0" time="420.473" skipped="0" timestamp="2025-09-10T09:18:45.698Z" hostname="muhammadsyazzwii - localhost" id="Test Suites/TS0040">
+      <properties>
+         <property name="deviceName" value="John Weak"/>
+         <property name="devicePlatform" value="iOS"/>
+         <property name="logFolder" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844"/>
+         <property name="logFiles" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/execution0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/console0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/appium_error.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/appium.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/appium-proxy-server.log"/>
+         <property name="attachments" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495972156.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495980681.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495989318.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496029459.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496065818.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496084960.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496111113.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496127310.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496152958.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496171276.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496212215.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496249496.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496269384.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496293846.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496310501.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496336675.png"/>
+         <property name="hostName" value="muhammadsyazzwii - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.19.0&quot;,&quot;git-sha&quot;:&quot;c19f08b3e8ea46ba94bd9315c46c0dda10ead31c&quot;,&quot;built&quot;:&quot;2025-06-23 13:04:48 +0000&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="iOS"/>
+         <property name="appiumVersion" value="2.19.0"/>
+         <property name="userFullName" value="katalon test"/>
+         <property name="deviceId" value="00008130-001854493C89001C"/>
+         <property name="deviceName" value="John Weak"/>
+         <property name="deviceOSVersion" value="18.3.2"/>
+         <property name="deviceModel" value="iPhone16,1"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="projectName" value="iOS_TestCases"/>
+         <property name="deviceManufacturer" value="Apple"/>
+      </properties>
+      <testcase name="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0040_verify_deposit_fd_for_all_companies_with_T_and_T_1_ios" time="420.319" classname="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0040_verify_deposit_fd_for_all_companies_with_T_and_T_1_ios" status="PASSED">
+         <system-out><![CDATA[10-09-2025T17:18:45 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0040_verify_deposit_fd_for_all_companies_with_T_and_T_1_ios: Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0040_verify_deposit_fd_for_all_companies_with_T_and_T_1_ios
+
+10-09-2025T17:18:45 - [TEST_STEP][PASSED] - Start listener action : setupAppBeforeTestCase: Mobile driver instance: IOSDriver:  on IOS (cdc61bd5-3042-4f8a-a130-eeca7ab55c72)
+
+10-09-2025T17:18:45 - [TEST_STEP][PASSED] - if (PLATFORM_NAME == "Android"): null
+
+10-09-2025T17:18:45 - [TEST_STEP][PASSED] - else if (PLATFORM_NAME == "iOS"): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:18:45 - [TEST_STEP][PASSED] - startApplication(APP_PACKAGE, false): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:18:45 - [MESSAGE][INFO] - Starting application: 'org.convm2e.m2euat'
+
+10-09-2025T17:18:46 - [MESSAGE][INFO] - User set preference: ['deviceId', '00008130-001854493C89001C']
+
+10-09-2025T17:18:56 - [MESSAGE][WARNING] - Failed to start ios_webkit_debug_proxy on default port 27753
+
+10-09-2025T17:18:56 - [MESSAGE][INFO] - Detected NodeJS location: "/opt/homebrew/Cellar/node/24.3.0/bin/node"
+
+10-09-2025T17:18:56 - [MESSAGE][INFO] - PATH: /opt/homebrew/Cellar/node/24.3.0/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin
+
+10-09-2025T17:18:56 - [MESSAGE][INFO] - APPIUM_HOME: /Users/muhammadsyazzwii/.appium
+
+10-09-2025T17:18:56 - [MESSAGE][INFO] - appium outlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/appium.log
+
+10-09-2025T17:18:56 - [MESSAGE][INFO] - appium errlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/appium_error.log
+
+10-09-2025T17:18:57 - [MESSAGE][INFO] - Appium server started on port 51,386
+
+10-09-2025T17:19:10 - [MESSAGE][PASSED] - Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:19:10 - [TEST_STEP][PASSED] - driver = getDriver(): null
+
+10-09-2025T17:19:10 - [TEST_STEP][PASSED] - logInfo("Mobile driver instance: " + driver): Mobile driver instance: IOSDriver:  on IOS (cdc61bd5-3042-4f8a-a130-eeca7ab55c72)
+
+10-09-2025T17:19:10 - [MESSAGE][INFO] - Mobile driver instance: IOSDriver:  on IOS (cdc61bd5-3042-4f8a-a130-eeca7ab55c72)
+
+10-09-2025T17:19:10 - [TEST_STEP][PASSED] - enterprise_details = DataUtils.getUserData1("ACC_DEPOSIT_FD_MOBILE"): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - languageMap = DataUtils.loadLanguageData(): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - enterprise_userdata = get("COMPANY_DETAILS").get(0): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - enterprise_account_userdata = enterprise_details.get("DEPOSIT_FD"): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - company_data = DataUtils.company_data_list(enterprise_account_userdata): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:19:11 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow: Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - allUsers = DataUtils.getUserRegistration(DATA_FILE_NAME): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - user_details = allUsers.get("USER_3"): null
+
+10-09-2025T17:19:11 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_userId(user_details.get("FULL_USER_ID")): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:19:11 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is present
+
+10-09-2025T17:19:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:12 - [MESSAGE][PASSED] - Text of element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is: 'MY******03 MY000420225 '
+
+10-09-2025T17:19:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:13 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:19:13 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_login_with_pin(): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:19:14 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin' is present
+
+10-09-2025T17:19:14 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:15 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:19:15 - [TEST_STEP][PASSED] - EnterPinPage.enter_pin(user_details.get("PIN")): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:16 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+10-09-2025T17:19:16 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:17 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:18 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:18 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:19 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:20 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:21 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:22 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:23 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:23 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:24 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:25 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:19:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:26 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:19:26 - [TEST_STEP][PASSED] - EnterPinPage.tap_keyboard_OK(): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:19:27 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK' is present
+
+10-09-2025T17:19:27 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:28 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:19:28 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:19:28 - [TEST_STEP][PASSED] - HomePage.select_account(enterprise_userdata.get("account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:19:30 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:19:31 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:19:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:32 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:19:37 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495972156.png]]
+
+10-09-2025T17:19:37 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:19:37 - [TEST_STEP][PASSED] - HomePage.select_sub_account_from_overview_section(enterprise_userdata.get("sub_account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:19:38 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:19:39 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:19:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:40 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:19:40 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495980681.png]]
+
+10-09-2025T17:19:40 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:19:40 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for POLLY SDN BHD
+
+10-09-2025T17:19:45 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:19:46 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:19:46 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:19:48 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:19:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:19:49 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:19:49 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:19:49 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757495989318.png]]
+
+10-09-2025T17:19:50 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:19:50 - [MESSAGE][INFO] - companyWiseData = [MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB:[[user_id:, password:, corp_id:, user_name:, company_name:MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:Yes, account_name:Maybank Dana Arif, account_no:262366004916, currency:MYR, no_of_deposits:1, principal_amount:12,000.00, no_of_deposits_T_1:3, principal_amount_T_1:24,000.00, account_available_balance_T_1:27,249,638.95]], POLLY SDN BHD:[[user_id:, password:, corp_id:, user_name:, company_name:POLLY SDN BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:Maybank Conventional Fixed Deposit, account_no:214012002544, currency:MYR, no_of_deposits:1, principal_amount:1,000,000.00, no_of_deposits_T_1:3, principal_amount_T_1:2,285,000.00, account_available_balance_T_1:]]]
+
+10-09-2025T17:19:50 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:19:51 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:19:52 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:19:56 - [MESSAGE][INFO] - Verified company 'MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB' exists in iOS
+
+10-09-2025T17:19:57 - [MESSAGE][INFO] - Verified 1 Account(s) for MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB
+
+10-09-2025T17:19:57 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:19:57 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:19:59 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:20:03 - [MESSAGE][INFO] - Verified company 'POLLY SDN BHD' exists in iOS
+
+10-09-2025T17:20:03 - [MESSAGE][INFO] - Verified 1 Account(s) for POLLY SDN BHD
+
+10-09-2025T17:20:03 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "no_of_deposits", "principal_amount", languageMap.get("NO_OF_DEPOSITS"), languageMap.get("TOTAL_PRINCIPAL_AMOUNT")): Tapped on element ''
+
+10-09-2025T17:20:05 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:20:06 - [MESSAGE][INFO] - Tapped company row: MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB 1 Account 
+
+10-09-2025T17:20:10 - [MESSAGE][INFO] - Verified account 'Maybank Dana Arif' exists in iOS
+
+10-09-2025T17:20:15 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:20:20 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:20:24 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:20:29 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:20:29 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:20:29 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496029459.png]]
+
+10-09-2025T17:20:34 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:20:38 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:20:38 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 12,000.00
+
+10-09-2025T17:20:38 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:20:40 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:20:42 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:20:42 - [MESSAGE][INFO] - Tapped company row: POLLY SDN BHD 1 Account 
+
+10-09-2025T17:20:47 - [MESSAGE][INFO] - Verified account 'Maybank Conventional Fixed Deposit' exists in iOS
+
+10-09-2025T17:20:51 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:20:56 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:01 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:21:05 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:05 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:21:06 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496065818.png]]
+
+10-09-2025T17:21:10 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:21:15 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:15 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 1,000,000.00
+
+10-09-2025T17:21:15 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:21:16 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:21:16 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "no_of_deposits", "principal_amount", languageMap.get("NO_OF_DEPOSITS"), languageMap.get("TOTAL_PRINCIPAL_AMOUNT")): Total Principal Amount amount is verified as 1,000,000.00
+
+10-09-2025T17:21:21 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:21:21 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:21:22 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:21:23 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:21:23 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:21:24 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:21:24 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:21:25 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496084960.png]]
+
+10-09-2025T17:21:26 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:21:31 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:21:35 - [MESSAGE][INFO] - Verified account 'Maybank Dana Arif' exists in iOS
+
+10-09-2025T17:21:39 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:21:43 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:47 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:21:51 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:51 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:21:51 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496111113.png]]
+
+10-09-2025T17:21:55 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:21:58 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:21:58 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 12,000.00
+
+10-09-2025T17:22:03 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:22:04 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:22:04 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:22:06 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:22:06 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:22:07 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:22:07 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:22:07 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496127310.png]]
+
+10-09-2025T17:22:08 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:22:13 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:22:17 - [MESSAGE][INFO] - Verified account 'Maybank Conventional Fixed Deposit' exists in iOS
+
+10-09-2025T17:22:21 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:22:25 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:22:29 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:22:32 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:22:32 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:22:33 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496152958.png]]
+
+10-09-2025T17:22:37 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:22:40 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:22:40 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 1,000,000.00
+
+10-09-2025T17:22:40 - [TEST_STEP][PASSED] - DepositPage.click_toggle_btn(languageMap.get("SHOW_YESTERDAYS_DETAILS")): Tapped on element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle'
+
+10-09-2025T17:22:41 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle' is present
+
+10-09-2025T17:22:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:22:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle'
+
+10-09-2025T17:22:42 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for POLLY SDN BHD
+
+10-09-2025T17:22:47 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:22:48 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:22:48 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:22:50 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:22:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:22:51 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:22:51 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:22:51 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496171276.png]]
+
+10-09-2025T17:22:52 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:22:52 - [MESSAGE][INFO] - companyWiseData = [MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB:[[user_id:, password:, corp_id:, user_name:, company_name:MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:Yes, account_name:Maybank Dana Arif, account_no:262366004916, currency:MYR, no_of_deposits:1, principal_amount:12,000.00, no_of_deposits_T_1:3, principal_amount_T_1:24,000.00, account_available_balance_T_1:27,249,638.95]], POLLY SDN BHD:[[user_id:, password:, corp_id:, user_name:, company_name:POLLY SDN BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:Maybank Conventional Fixed Deposit, account_no:214012002544, currency:MYR, no_of_deposits:1, principal_amount:1,000,000.00, no_of_deposits_T_1:3, principal_amount_T_1:2,285,000.00, account_available_balance_T_1:]]]
+
+10-09-2025T17:22:52 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:22:53 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:22:54 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:22:58 - [MESSAGE][INFO] - Verified company 'MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB' exists in iOS
+
+10-09-2025T17:22:59 - [MESSAGE][INFO] - Verified 1 Account(s) for MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB
+
+10-09-2025T17:22:59 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:22:59 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:23:01 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:23:05 - [MESSAGE][INFO] - Verified company 'POLLY SDN BHD' exists in iOS
+
+10-09-2025T17:23:06 - [MESSAGE][INFO] - Verified 1 Account(s) for POLLY SDN BHD
+
+10-09-2025T17:23:06 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "no_of_deposits", "principal_amount_T_1", languageMap.get("NO_OF_DEPOSITS"), languageMap.get("TOTAL_PRINCIPAL_AMOUNT")): Tapped on element ''
+
+10-09-2025T17:23:08 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:23:09 - [MESSAGE][INFO] - Tapped company row: MAYBANK RCMS RPP PROJECT FOR SYSTEM INTEGRATION TESTING TO CATER FOR CUSTOMER NAME MORE THAN HUNDREDAND FORTY CHARACTERS BBBBBBBBBBBBBBBBBBBBBBBBBB 1 Account 
+
+10-09-2025T17:23:13 - [MESSAGE][INFO] - Verified account 'Maybank Dana Arif' exists in iOS
+
+10-09-2025T17:23:18 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:23:22 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:23:27 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:23:32 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:23:32 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:23:32 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496212215.png]]
+
+10-09-2025T17:23:37 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:23:42 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:23:42 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 24,000.00
+
+10-09-2025T17:23:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:23:43 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:23:45 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:23:46 - [MESSAGE][INFO] - Tapped company row: POLLY SDN BHD 1 Account 
+
+10-09-2025T17:23:50 - [MESSAGE][INFO] - Verified account 'Maybank Conventional Fixed Deposit' exists in iOS
+
+10-09-2025T17:23:55 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:24:00 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:24:04 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:24:09 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:24:09 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:24:09 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496249496.png]]
+
+10-09-2025T17:24:14 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:24:19 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:24:19 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 2,285,000.00
+
+10-09-2025T17:24:19 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:24:20 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:24:20 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "no_of_deposits", "principal_amount_T_1", languageMap.get("NO_OF_DEPOSITS"), languageMap.get("TOTAL_PRINCIPAL_AMOUNT")): Total Principal Amount amount is verified as 2,285,000.00
+
+10-09-2025T17:24:25 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:24:26 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:24:26 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:24:28 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:24:28 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:24:29 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:24:29 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:24:29 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496269384.png]]
+
+10-09-2025T17:24:30 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:24:35 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:24:37 - [MESSAGE][INFO] - Verified account 'Maybank Dana Arif' exists in iOS
+
+10-09-2025T17:24:42 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:24:46 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:24:49 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:24:53 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:24:53 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:24:54 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496293846.png]]
+
+10-09-2025T17:24:58 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:25:02 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:25:02 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 24,000.00
+
+10-09-2025T17:25:07 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:25:07 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:25:07 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:25:09 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:25:09 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:25:10 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:25:10 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:25:10 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496310501.png]]
+
+10-09-2025T17:25:11 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:25:16 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:25:20 - [MESSAGE][INFO] - Verified account 'Maybank Conventional Fixed Deposit' exists in iOS
+
+10-09-2025T17:25:24 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:25:28 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:25:32 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:25:36 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:25:36 - [MESSAGE][INFO] - No of Deposits amount is verified as 1
+
+10-09-2025T17:25:36 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_171844/TS0040/20250910_171844/1757496336675.png]]
+
+10-09-2025T17:25:40 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:25:44 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:25:44 - [MESSAGE][INFO] - Total Principal Amount amount is verified as 2,285,000.00
+
+10-09-2025T17:25:44 - [TEST_STEP][PASSED] - Start listener action : closeAppAfterEachCase: Close app successfully
+
+10-09-2025T17:25:44 - [TEST_STEP][PASSED] - closeApplication(): Close app successfully
+
+10-09-2025T17:25:46 - [MESSAGE][PASSED] - Close app successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[10-09-2025T17:18:45 - [TEST_SUITE][PASSED] - TS0040: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

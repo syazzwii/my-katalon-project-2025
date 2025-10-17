@@ -1,0 +1,108 @@
+[38;5;112m[Appium][0m Welcome to Appium v2.19.0 (REV c19f08b3e8ea46ba94bd9315c46c0dda10ead31c)
+[38;5;112m[Appium][0m Non-default server args:
+[38;5;112m[Appium][0m { basePath: [32m'/wd/hub'[39m, loglevel: [32m'info'[39m, port: [33m65053[39m }
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Attempting to load driver xcuitest...
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:65053/wd/hub
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:65053/wd/hub (only accessible from the same host)
+	http://172.20.10.4:65053/wd/hub
+	http://169.254.49.238:65053/wd/hub
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@4.2.4 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m   - xcuitest@9.10.3 (automationName 'XCUITest')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m3 ms - 200[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session[39m [90m{"capabilities":{"firstMatch":[{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":65016,"platformName":"IOS"}]},"desiredCapabilities":{"appium:app":"org.convm2e.m2euat","appium:automationName":"XCUITest","appium:deviceId":"00008130-001854493C89001C","appium:deviceName":"John Weak","appium:fullReset":false,"appium:newCommandTimeout":1800,"appium:noReset":true,"appium:platformVersion":"18.3.2","appium:udid":"00008130-001854493C89001C","appium:waitForAppScript":"true;","appium:wdaLocalPort":65016}}[39m
+[38;5;112m[Appium][0m Attempting to find matching driver for automationName 'XCUITest' and platformName 'IOS'
+[38;5;112m[Appium][0m The 'xcuitest' driver was installed and matched caps.
+[38;5;112m[Appium][0m Will require it at /Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver
+[38;5;198m[AppiumDriver@3ab2][0m Appium v2.19.0 creating new XCUITestDriver (v9.10.3) session
+[38;5;198m[AppiumDriver@3ab2][0m Checking BaseDriver versions for Appium and XCUITestDriver
+[38;5;198m[AppiumDriver@3ab2][0m Appium's BaseDriver version is 9.18.0
+[38;5;198m[AppiumDriver@3ab2][0m XCUITestDriver's BaseDriver version is 9.18.0
+[38;5;153m[XCUITestDriver@20d8][0m The following provided capabilities were not recognized by this driver:
+[38;5;153m[XCUITestDriver@20d8][0m   deviceId
+[38;5;153m[XCUITestDriver@20d8][0m   waitForAppScript
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Session created with session id: fa5500c0-b493-41b4-8622-022d9a84eba5
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Determining device to run tests on: udid: '00008130-001854493C89001C', real device: true
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Normalized platformVersion capability value '18.3.2' to '18.3'
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Using WDA path: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent'
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Using WDA agent: '/Users/muhammadsyazzwii/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent/WebDriverAgent.xcodeproj'
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m The pyidevice tool is not present in PATH. Skipping crash logs collection for real devices.
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Setting up real device
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008130-001854493C89001C on local port 65016, device port 65016
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008130-001854493C89001C:65016
+[38;5;36m[fa5500c0][0m[38;5;151m[WD Proxy][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Launching WebDriverAgent on the device
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m There is no need to perform the project cleanup. A fresh install has been detected
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m socket hang up
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Determined the downstream protocol as 'W3C'
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m WDA session startup took 1300ms
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m WebDriverAgent version: '9.15.2'
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Requesting connection for device 00008130-001854493C89001C on local port 9100, device port 9100
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Successfully requested the connection for 00008130-001854493C89001C:9100
+[38;5;36m[fa5500c0][0m[38;5;198m[AppiumDriver@3ab2][0m New XCUITestDriver session created successfully, session fa5500c0-b493-41b4-8622-022d9a84eba5 added to master session list
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session [39m[32m200[39m [90m11890 ms - 581[39m [90m[39m
+[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/status[39m [90m{}[39m
+[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/status [39m[32m200[39m [90m1 ms - 200[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts[39m [90m{"implicit":30000}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/appium/settings[39m [90m{"settings":{"respectSystemAlerts":true}}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/appium/settings [39m[32m200[39m [90m14 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync[39m [90m{"script":"mobile: deviceScreenInfo","args":[]}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync [39m[32m200[39m [90m384 ms - 103[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync[39m [90m{"script":"mobile: deviceScreenInfo","args":[]}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync [39m[32m200[39m [90m1 ms - 103[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts[39m [90m{"implicit":50}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/window/rect[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Got response with status 404: {"value":{"error":"stale element reference","message":"The previously found element \"Application 'org.convm2e.m2euat'\" is not present in the current view anymore. Make sure the application UI has the expected state. Original error: Error getting main window Unknown kAXError value -25218","traceback":"(\n\t0   CoreFoundation                      0x0000000192f0a608 0013A8B1-2524-3534-B5BA-681AAF18C798 + 185864\n\t1   libobjc.A.dylib                     0x0000000190485244 objc_exception_throw + 88\n\t2   WebDriverAgentLib                   0x00000001070ffbac +[FBLogger log:] + 0\n\t3   WebDriverAgentLib                   0x00000001070feae0 -[XCUIElement(FBUtilities) fb_takeSnapshot:] + 468\n\t4   WebDriverAgentLib                   0x00000001070feb74 -[XCUIElement(FBUtilities) fb_standardSnapshot] + 40\n\t5   WebDriverAgentLib                   0x00000001070f503c -[XCUIElement(WebDriverAttributesForwarding) fb_snapshotForAttributeName:] + 348\n\t6   WebDriverAgentLib                   0x00000001070f54dc -[X...
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/window/rect [39m[33m404[39m [90m8294 ms - 1422[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts[39m [90m{"implicit":30000}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/timeouts [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m1 ms - 22[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/contexts[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;87m[RemoteDebugger][0m Remote Debugger version 13.1.1
+[38;5;36m[fa5500c0][0m[38;5;87m[RemoteDebugger][0m Setting communication protocol: using Target-based communication
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m The remote debugger did not report any active web applications within 5000ms timeout. Consider increasing the value of 'webviewConnectTimeout' capability to wait longer on slower devices.
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/contexts [39m[32m200[39m [90m5124 ms - 24[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{"name":"NATIVE_APP"}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m2 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/screenshot[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/screenshot [39m[32m200[39m [90m182 ms - 188036[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{"name":"NATIVE_APP"}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m0 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m0 ms - 22[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mGET[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/contexts[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- GET /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/contexts [39m[32m200[39m [90m0 ms - 24[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{"name":"NATIVE_APP"}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m0 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync[39m [90m{"script":"mobile: activeAppInfo","args":[]}[39m
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Proxying to WDA with an unknown route: GET /wda/activeAppInfo
+[38;5;36m[fa5500c0][0m[38;5;153m[XCUITestDriver@20d8][0m Got response with status 500: {"value":{"error":"unknown error","message":"*** -[__NSPlaceholderDictionary initWithObjects:forKeys:count:]: attempt to insert nil object from objects[2]","traceback":"(\n\t0   CoreFoundation                      0x0000000192f0a608 0013A8B1-2524-3534-B5BA-681AAF18C798 + 185864\n\t1   libobjc.A.dylib                     0x0000000190485244 objc_exception_throw + 88\n\t2   CoreFoundation                      0x0000000192f1e3a8 0013A8B1-2524-3534-B5BA-681AAF18C798 + 267176\n\t3   CoreFoundation                      0x0000000192f1d744 0013A8B1-2524-3534-B5BA-681AAF18C798 + 264004\n\t4   WebDriverAgentLib                   0x0000000107101fc8 +[FBCustomCommands handleActiveAppInfo:] + 524\n\t5   WebDriverAgentLib                   0x00000001070d0b54 -[FBRoute_TargetAction mountRequest:intoResponse:] + 168\n\t6   WebDriverAgentLib                   0x00000001070b9aec __37-[FBWebServer registerRouteHandlers:]_block_invoke + 428\n\t7   WebDriverAgentLib                   0x00000001070f2e7c -[RoutingHTTPServer handl...
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/execute/sync [39m[31m500[39m [90m6241 ms - 1613[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mPOST[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context[39m [90m{"name":"NATIVE_APP"}[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- POST /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5/context [39m[32m200[39m [90m1 ms - 14[39m [90m[39m
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m-->[39m [37mDELETE[39m [37m/wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5[39m [90m{}[39m
+[38;5;36m[fa5500c0][0m[38;5;198m[AppiumDriver@3ab2][0m Removing session fa5500c0-b493-41b4-8622-022d9a84eba5 from our master session list
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Releasing connections for 00008130-001854493C89001C device on any port number
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Found cached connections to release: ["00008130-001854493C89001C:65016","00008130-001854493C89001C:9100"]
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008130-001854493C89001C:65016'
+[38;5;36m[fa5500c0][0m[38;5;23m[DevCon Factory][0m Releasing the listener for '00008130-001854493C89001C:9100'
+[38;5;36m[fa5500c0][0m[38;5;109m[iProxy@00008130:9100][0m The connection has been closed
+[38;5;36m[fa5500c0][0m[38;5;86m[HTTP][0m [37m<-- DELETE /wd/hub/session/fa5500c0-b493-41b4-8622-022d9a84eba5 [39m[32m200[39m [90m7 ms - 14[39m [90m[39m
+[38;5;112m[Appium][0m Received SIGTERM - shutting down
+[38;5;86m[HTTP][0m Closing Appium HTTP server
+[38;5;86m[HTTP][0m Appium HTTP server has been successfully closed after 0ms

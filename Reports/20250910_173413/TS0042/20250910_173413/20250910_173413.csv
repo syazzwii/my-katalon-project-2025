@@ -1,0 +1,17 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS0042,,,,10-09-2025 17:34:14,10-09-2025 17:36:51,2m - 36.363s,PASSED
+,,,,,,,
+Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0042_verify_loanfinancing_od_for_all_companies_ios,,,,10-09-2025 17:34:14,10-09-2025 17:36:51,2m - 36.201s,PASSED
+Start listener action : setupAppBeforeTestCase,,,,10-09-2025 17:34:14,10-09-2025 17:34:39,24.837s,PASSED
+"enterprise_details = DataUtils.getUserData1(""LOANS_FINANCING_OD_MOBILE"")",,,,10-09-2025 17:34:39,10-09-2025 17:34:40,0.337s,PASSED
+languageMap = DataUtils.loadLanguageData(),,,,10-09-2025 17:34:40,10-09-2025 17:34:40,0.048s,PASSED
+"enterprise_userdata = get(""COMPANY_DETAILS"").get(0)",,,,10-09-2025 17:34:40,10-09-2025 17:34:40,0.001s,PASSED
+"enterprise_account_userdata = enterprise_details.get(""LOANS_FINANCE_OD"")",,,,10-09-2025 17:34:40,10-09-2025 17:34:40,0.001s,PASSED
+company_data = DataUtils.company_data_list(enterprise_account_userdata),,,,10-09-2025 17:34:40,10-09-2025 17:34:40,0.003s,PASSED
+"callTestCase(findTestCase(""Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow""), [:], STOP_ON_FAILURE)",,Login with PIN flow,,10-09-2025 17:34:40,10-09-2025 17:34:57,17.132s,PASSED
+"HomePage.select_account(enterprise_userdata.get(""account_selection""))",,,,10-09-2025 17:34:57,10-09-2025 17:35:10,13.023s,PASSED
+"HomePage.select_sub_account_from_overview_section(enterprise_userdata.get(""sub_account_selection""))",,,,10-09-2025 17:35:10,10-09-2025 17:35:13,3.062s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 17:35:13,10-09-2025 17:35:29,16.339s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""overdraft_limit"", ""utilised_amount"", languageMap.get(""OVERDRAFT_LIMIT""), languageMap.get(""UTILISED_AMOUNT""))",,,,10-09-2025 17:35:29,10-09-2025 17:36:05,35.396s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""overdraft_limit"", ""utilised_amount"", languageMap.get(""OVERDRAFT_LIMIT""), languageMap.get(""UTILISED_AMOUNT""))",,,,10-09-2025 17:36:05,10-09-2025 17:36:49,44.689s,PASSED
+Start listener action : closeAppAfterEachCase,,,,10-09-2025 17:36:49,10-09-2025 17:36:51,1.272s,PASSED

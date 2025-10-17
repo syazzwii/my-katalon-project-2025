@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS0039" time="464.93" tests="1" failures="1" errors="0">
+   <testsuite name="TS0039" tests="1" failures="1" errors="0" time="464.93" skipped="0" timestamp="2025-09-10T10:13:06.762Z" hostname="muhammadsyazzwii - localhost" id="Test Suites/TS0039">
+      <properties>
+         <property name="deviceName" value="John Weak"/>
+         <property name="devicePlatform" value="iOS"/>
+         <property name="logFolder" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305"/>
+         <property name="logFiles" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/execution0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/console0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/appium_error.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/appium.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/appium-proxy-server.log"/>
+         <property name="attachments" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499235416.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499243689.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499253882.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499302028.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499345149.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499365012.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499393685.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499410310.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499436446.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499453935.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499502645.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499546185.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499566354.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499595941.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499612584.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499642052.png"/>
+         <property name="hostName" value="muhammadsyazzwii - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.19.0&quot;,&quot;git-sha&quot;:&quot;c19f08b3e8ea46ba94bd9315c46c0dda10ead31c&quot;,&quot;built&quot;:&quot;2025-06-23 13:04:48 +0000&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="iOS"/>
+         <property name="appiumVersion" value="2.19.0"/>
+         <property name="userFullName" value="katalon test"/>
+         <property name="deviceId" value="00008130-001854493C89001C"/>
+         <property name="deviceName" value="John Weak"/>
+         <property name="deviceOSVersion" value="18.3.2"/>
+         <property name="deviceModel" value="iPhone16,1"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="projectName" value="iOS_TestCases"/>
+         <property name="deviceManufacturer" value="Apple"/>
+      </properties>
+      <testcase name="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios" time="464.774" classname="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios" status="FAILED">
+         <failure type="FAILED" message="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios FAILED.&#xa;Reason:&#xa;com.kms.katalon.core.exception.StepFailedException: Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list&#xa;	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)&#xa;	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_accountname(AccountManagement.groovy:93)&#xa;	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:29)&#xa;	at TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios.run(TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios:29)&#xa;	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)&#xa;	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)&#xa;	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)&#xa;	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)&#xa;	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)&#xa;	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)&#xa;	at TempTestSuite1757499185387.run(TempTestSuite1757499185387.groovy:35)&#xa;	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)&#xa;	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)&#xa;	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)&#xa;"/>
+         <system-out><![CDATA[10-09-2025T18:13:06 - [TEST_CASE][FAILED] - Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios: Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_accountname(AccountManagement.groovy:93)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:29)
+	at TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios.run(TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757499185387.run(TempTestSuite1757499185387.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+
+10-09-2025T18:13:06 - [TEST_STEP][PASSED] - Start listener action : setupAppBeforeTestCase: Mobile driver instance: IOSDriver:  on IOS (c6219595-caf6-4d1d-a3a9-ab522103a609)
+
+10-09-2025T18:13:06 - [TEST_STEP][PASSED] - if (PLATFORM_NAME == "Android"): null
+
+10-09-2025T18:13:07 - [TEST_STEP][PASSED] - else if (PLATFORM_NAME == "iOS"): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T18:13:07 - [TEST_STEP][PASSED] - startApplication(APP_PACKAGE, false): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T18:13:07 - [MESSAGE][INFO] - Starting application: 'org.convm2e.m2euat'
+
+10-09-2025T18:13:07 - [MESSAGE][INFO] - User set preference: ['deviceId', '00008130-001854493C89001C']
+
+10-09-2025T18:13:17 - [MESSAGE][WARNING] - Failed to start ios_webkit_debug_proxy on default port 27753
+
+10-09-2025T18:13:17 - [MESSAGE][INFO] - Detected NodeJS location: "/opt/homebrew/Cellar/node/24.3.0/bin/node"
+
+10-09-2025T18:13:17 - [MESSAGE][INFO] - PATH: /opt/homebrew/Cellar/node/24.3.0/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin
+
+10-09-2025T18:13:17 - [MESSAGE][INFO] - APPIUM_HOME: /Users/muhammadsyazzwii/.appium
+
+10-09-2025T18:13:17 - [MESSAGE][INFO] - appium outlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/appium.log
+
+10-09-2025T18:13:17 - [MESSAGE][INFO] - appium errlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/appium_error.log
+
+10-09-2025T18:13:18 - [MESSAGE][INFO] - Appium server started on port 52,128
+
+10-09-2025T18:13:34 - [MESSAGE][PASSED] - Started application: 'org.convm2e.m2euat'
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - driver = getDriver(): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - logInfo("Mobile driver instance: " + driver): Mobile driver instance: IOSDriver:  on IOS (c6219595-caf6-4d1d-a3a9-ab522103a609)
+
+10-09-2025T18:13:34 - [MESSAGE][INFO] - Mobile driver instance: IOSDriver:  on IOS (c6219595-caf6-4d1d-a3a9-ab522103a609)
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - enterprise_details = DataUtils.getUserData1("ACC_DEPOSIT_CA_MOBILE"): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - languageMap = DataUtils.loadLanguageData(): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - enterprise_userdata = get("COMPANY_DETAILS").get(0): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - enterprise_account_userdata = enterprise_details.get("DEPOSIT_CA"): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - company_data = DataUtils.company_data_list(enterprise_account_userdata): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T18:13:34 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow: Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - allUsers = DataUtils.getUserRegistration(DATA_FILE_NAME): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - user_details = allUsers.get("USER_3"): null
+
+10-09-2025T18:13:34 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_userId(user_details.get("FULL_USER_ID")): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T18:13:35 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is present
+
+10-09-2025T18:13:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:36 - [MESSAGE][PASSED] - Text of element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is: 'MY******03 MY000420225 '
+
+10-09-2025T18:13:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T18:13:37 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_login_with_pin(): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T18:13:37 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin' is present
+
+10-09-2025T18:13:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T18:13:38 - [TEST_STEP][PASSED] - EnterPinPage.enter_pin(user_details.get("PIN")): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:39 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+10-09-2025T18:13:40 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:40 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:41 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:41 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:43 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:45 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:45 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:46 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:47 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:48 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:48 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T18:13:48 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:49 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T18:13:49 - [TEST_STEP][PASSED] - EnterPinPage.tap_keyboard_OK(): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T18:13:50 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK' is present
+
+10-09-2025T18:13:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:51 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T18:13:51 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T18:13:51 - [TEST_STEP][PASSED] - HomePage.select_account(enterprise_userdata.get("account_selection")): The User clicked on the sub account name
+
+10-09-2025T18:13:53 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:13:54 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:13:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:13:55 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:14:00 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499235416.png]]
+
+10-09-2025T18:14:00 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T18:14:00 - [TEST_STEP][PASSED] - HomePage.select_sub_account_from_overview_section(enterprise_userdata.get("sub_account_selection")): The User clicked on the sub account name
+
+10-09-2025T18:14:01 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:14:02 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:14:02 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:14:03 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:14:03 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499243689.png]]
+
+10-09-2025T18:14:03 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T18:14:03 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for AUTOMATION 21 HARDWARE SDN BHD
+
+10-09-2025T18:14:08 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:14:09 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:14:09 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:14:12 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:14:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:14:13 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:14:13 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:14:14 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499253882.png]]
+
+10-09-2025T18:14:15 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:14:15 - [MESSAGE][INFO] - companyWiseData = [ACCOUNTANT PROFESSIONAL 118:[[user_id:, password:, corp_id:, user_name:, company_name:ACCOUNTANT PROFESSIONAL 118, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:ISLAMIC CURRENT ACCOUNT, account_no:512362003562, currency:MYR, account_ledger_balance_T:806,512.69, account_available_balance_T:806,512.69, account_ledger_balance_T_1:809,265.69, account_available_balance_T_1:809,265.69, invalid_search:abe, valid_search:COR, account_type:, select_company:KFC MALAYSIA RCMS'S TEST, select_account_no:5640 1680 2003]], AUTOMATION 21 HARDWARE SDN BHD:[[user_id:, password:, corp_id:, user_name:, company_name:AUTOMATION 21 HARDWARE SDN BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:PREMIER MUDHARABAH ACCOUNT, account_no:6016411700, currency:MYR, account_ledger_balance_T:42,139,485.16, account_available_balance_T:42,139,485.16, account_ledger_balance_T_1:-, account_available_balance_T_1:-, invalid_search:, valid_search:, account_type:, select_company:, select_account_no:]]]
+
+10-09-2025T18:14:15 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:14:15 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:14:17 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T18:14:22 - [MESSAGE][INFO] - Verified company 'ACCOUNTANT PROFESSIONAL 118' exists in iOS
+
+10-09-2025T18:14:22 - [MESSAGE][INFO] - Verified 1 Account(s) for ACCOUNTANT PROFESSIONAL 118
+
+10-09-2025T18:14:23 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:14:23 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:14:25 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T18:14:29 - [MESSAGE][INFO] - Verified company 'AUTOMATION 21 HARDWARE SDN BHD' exists in iOS
+
+10-09-2025T18:14:30 - [MESSAGE][INFO] - Verified 1 Account(s) for AUTOMATION 21 HARDWARE SDN BHD
+
+10-09-2025T18:14:30 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "account_ledger_balance_T", "account_available_balance_T", languageMap.get("LEDGER_BALANCE"), languageMap.get("AVAILABLE_BALANCE")): Tapped on element ''
+
+10-09-2025T18:14:32 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T18:14:33 - [MESSAGE][INFO] - Tapped company row: ACCOUNTANT PROFESSIONAL 118 1 Account 
+
+10-09-2025T18:14:41 - [MESSAGE][FAILED] - Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+
+10-09-2025T18:14:47 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:14:52 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:14:57 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:15:02 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:15:02 - [MESSAGE][INFO] - Ledger Balance amount is verified as 806,512.69
+
+10-09-2025T18:15:02 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499302028.png]]
+
+10-09-2025T18:15:07 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:15:12 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:15:12 - [MESSAGE][INFO] - Available Balance amount is verified as 806,512.69
+
+10-09-2025T18:15:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:15:13 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:15:15 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T18:15:16 - [MESSAGE][INFO] - Tapped company row: AUTOMATION 21 HARDWARE SDN BHD 1 Account 
+
+10-09-2025T18:15:25 - [MESSAGE][FAILED] - Account 'PREMIER MUDHARABAH ACCOUNT' not found in iOS account list
+
+10-09-2025T18:15:30 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:15:35 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:15:40 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:15:45 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:15:45 - [MESSAGE][INFO] - Ledger Balance amount is verified as 42,139,485.16
+
+10-09-2025T18:15:45 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499345149.png]]
+
+10-09-2025T18:15:50 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:15:55 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:15:55 - [MESSAGE][INFO] - Available Balance amount is verified as 42,139,485.16
+
+10-09-2025T18:15:55 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:15:56 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:15:56 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "account_ledger_balance_T", "account_available_balance_T", languageMap.get("LEDGER_BALANCE"), languageMap.get("AVAILABLE_BALANCE")): Available Balance amount is verified as 42,139,485.16
+
+10-09-2025T18:16:01 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:16:01 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:16:02 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:16:03 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:16:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:16:05 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:16:05 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:16:05 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499365012.png]]
+
+10-09-2025T18:16:06 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:16:11 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:16:17 - [MESSAGE][FAILED] - Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+
+10-09-2025T18:16:21 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:16:25 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:16:29 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:16:33 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:16:33 - [MESSAGE][INFO] - Ledger Balance amount is verified as 806,512.69
+
+10-09-2025T18:16:33 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499393685.png]]
+
+10-09-2025T18:16:37 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:16:41 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:16:41 - [MESSAGE][INFO] - Available Balance amount is verified as 806,512.69
+
+10-09-2025T18:16:46 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:16:47 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:16:47 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:16:49 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:16:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:16:50 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:16:50 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:16:50 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499410310.png]]
+
+10-09-2025T18:16:51 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:16:56 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:17:02 - [MESSAGE][FAILED] - Account 'PREMIER MUDHARABAH ACCOUNT' not found in iOS account list
+
+10-09-2025T18:17:06 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:17:09 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:17:13 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:17:16 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:17:16 - [MESSAGE][INFO] - Ledger Balance amount is verified as 42,139,485.16
+
+10-09-2025T18:17:16 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499436446.png]]
+
+10-09-2025T18:17:20 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:17:23 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:17:23 - [MESSAGE][INFO] - Available Balance amount is verified as 42,139,485.16
+
+10-09-2025T18:17:23 - [TEST_STEP][PASSED] - DepositPage.click_toggle_btn(languageMap.get("SHOW_YESTERDAYS_DETAILS")): Tapped on element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle'
+
+10-09-2025T18:17:24 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle' is present
+
+10-09-2025T18:17:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:17:25 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/Account_Management/DepositPage/iOS/icon_toggle'
+
+10-09-2025T18:17:25 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for AUTOMATION 21 HARDWARE SDN BHD
+
+10-09-2025T18:17:30 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:17:30 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:17:31 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:17:32 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:17:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:17:33 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:17:33 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:17:34 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499453935.png]]
+
+10-09-2025T18:17:35 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:17:35 - [MESSAGE][INFO] - companyWiseData = [ACCOUNTANT PROFESSIONAL 118:[[user_id:, password:, corp_id:, user_name:, company_name:ACCOUNTANT PROFESSIONAL 118, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:ISLAMIC CURRENT ACCOUNT, account_no:512362003562, currency:MYR, account_ledger_balance_T:806,512.69, account_available_balance_T:806,512.69, account_ledger_balance_T_1:809,265.69, account_available_balance_T_1:809,265.69, invalid_search:abe, valid_search:COR, account_type:, select_company:KFC MALAYSIA RCMS'S TEST, select_account_no:5640 1680 2003]], AUTOMATION 21 HARDWARE SDN BHD:[[user_id:, password:, corp_id:, user_name:, company_name:AUTOMATION 21 HARDWARE SDN BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, verify_view_details:, account_name:PREMIER MUDHARABAH ACCOUNT, account_no:6016411700, currency:MYR, account_ledger_balance_T:42,139,485.16, account_available_balance_T:42,139,485.16, account_ledger_balance_T_1:-, account_available_balance_T_1:-, invalid_search:, valid_search:, account_type:, select_company:, select_account_no:]]]
+
+10-09-2025T18:17:35 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:17:35 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:17:37 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T18:17:42 - [MESSAGE][INFO] - Verified company 'ACCOUNTANT PROFESSIONAL 118' exists in iOS
+
+10-09-2025T18:17:43 - [MESSAGE][INFO] - Verified 1 Account(s) for ACCOUNTANT PROFESSIONAL 118
+
+10-09-2025T18:17:43 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:17:43 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:17:45 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T18:17:50 - [MESSAGE][INFO] - Verified company 'AUTOMATION 21 HARDWARE SDN BHD' exists in iOS
+
+10-09-2025T18:17:50 - [MESSAGE][INFO] - Verified 1 Account(s) for AUTOMATION 21 HARDWARE SDN BHD
+
+10-09-2025T18:17:50 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "account_ledger_balance_T_1", "account_available_balance_T_1", languageMap.get("LEDGER_BALANCE"), languageMap.get("AVAILABLE_BALANCE")): Tapped on element ''
+
+10-09-2025T18:17:52 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T18:17:53 - [MESSAGE][INFO] - Tapped company row: ACCOUNTANT PROFESSIONAL 118 1 Account 
+
+10-09-2025T18:18:02 - [MESSAGE][FAILED] - Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+
+10-09-2025T18:18:07 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:18:12 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:18:17 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:18:22 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:18:22 - [MESSAGE][INFO] - Ledger Balance amount is verified as 809,265.69
+
+10-09-2025T18:18:22 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499502645.png]]
+
+10-09-2025T18:18:27 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:18:32 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:18:32 - [MESSAGE][INFO] - Available Balance amount is verified as 809,265.69
+
+10-09-2025T18:18:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:18:34 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:18:36 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T18:18:37 - [MESSAGE][INFO] - Tapped company row: AUTOMATION 21 HARDWARE SDN BHD 1 Account 
+
+10-09-2025T18:18:45 - [MESSAGE][FAILED] - Account 'PREMIER MUDHARABAH ACCOUNT' not found in iOS account list
+
+10-09-2025T18:18:50 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:18:56 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:19:01 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:19:06 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:19:06 - [MESSAGE][INFO] - Ledger Balance amount is verified as -
+
+10-09-2025T18:19:06 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499546185.png]]
+
+10-09-2025T18:19:11 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:19:16 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:19:16 - [MESSAGE][INFO] - Available Balance amount is verified as -
+
+10-09-2025T18:19:16 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:19:17 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:19:17 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "account_ledger_balance_T_1", "account_available_balance_T_1", languageMap.get("LEDGER_BALANCE"), languageMap.get("AVAILABLE_BALANCE")): Available Balance amount is verified as -
+
+10-09-2025T18:19:22 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:19:23 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:19:23 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:19:25 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:19:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:19:26 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:19:26 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:19:26 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499566354.png]]
+
+10-09-2025T18:19:27 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:19:32 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:19:39 - [MESSAGE][FAILED] - Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+
+10-09-2025T18:19:43 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:19:47 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:19:51 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:19:55 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:19:55 - [MESSAGE][INFO] - Ledger Balance amount is verified as 809,265.69
+
+10-09-2025T18:19:56 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499595941.png]]
+
+10-09-2025T18:20:00 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:20:04 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:20:04 - [MESSAGE][INFO] - Available Balance amount is verified as 809,265.69
+
+10-09-2025T18:20:09 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:20:09 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T18:20:09 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T18:20:11 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T18:20:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T18:20:12 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:20:12 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T18:20:12 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499612584.png]]
+
+10-09-2025T18:20:13 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T18:20:18 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T18:20:25 - [MESSAGE][FAILED] - Account 'PREMIER MUDHARABAH ACCOUNT' not found in iOS account list
+
+10-09-2025T18:20:29 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:20:33 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:20:37 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:20:42 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:20:42 - [MESSAGE][INFO] - Ledger Balance amount is verified as -
+
+10-09-2025T18:20:42 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_181305/TS0039/20250910_181305/1757499642052.png]]
+
+10-09-2025T18:20:46 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T18:20:50 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T18:20:50 - [MESSAGE][INFO] - Available Balance amount is verified as -
+
+10-09-2025T18:20:50 - [TEST_STEP][PASSED] - Start listener action : closeAppAfterEachCase: Close app successfully
+
+10-09-2025T18:20:50 - [TEST_STEP][PASSED] - closeApplication(): Close app successfully
+
+10-09-2025T18:20:51 - [MESSAGE][PASSED] - Close app successfully]]></system-out>
+         <system-err><![CDATA[10-09-2025T18:13:06 - [TEST_CASE][FAILED] - Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios: Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Account 'ISLAMIC CURRENT ACCOUNT' not found in iOS account list
+	at com.kms.katalon.core.util.KeywordUtil.markFailed(KeywordUtil.java:19)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_accountname(AccountManagement.groovy:93)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:29)
+	at TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios.run(TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757499185387.run(TempTestSuite1757499185387.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)]]></system-err>
+      </testcase>
+      <system-out><![CDATA[10-09-2025T18:13:06 - [TEST_SUITE][FAILED] - TS0039: null]]></system-out>
+      <system-err><![CDATA[10-09-2025T18:13:06 - [TEST_SUITE][FAILED] - TS0039: null]]></system-err>
+   </testsuite>
+</testsuites>

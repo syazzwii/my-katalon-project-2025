@@ -1,0 +1,21 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS0043,,,,10-09-2025 17:37:02,10-09-2025 17:43:09,6m - 6.987s,FAILED
+,,,,,,,
+Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0043_verify_loanfinancing_tl_for_all_companies_with_T_and_T_1_ios,,,,10-09-2025 17:37:02,10-09-2025 17:43:09,6m - 6.820s,FAILED
+Start listener action : setupAppBeforeTestCase,,,,10-09-2025 17:37:02,10-09-2025 17:37:27,24.737s,PASSED
+"enterprise_details = DataUtils.getUserData1(""LOANS_FINANCING_TL_MOBILE"")",,,,10-09-2025 17:37:27,10-09-2025 17:37:27,0.271s,PASSED
+languageMap = DataUtils.loadLanguageData(),,,,10-09-2025 17:37:27,10-09-2025 17:37:27,0.052s,PASSED
+"enterprise_userdata = get(""COMPANY_DETAILS"").get(0)",,,,10-09-2025 17:37:27,10-09-2025 17:37:27,0.002s,PASSED
+"enterprise_account_userdata = enterprise_details.get(""LOANS_FINANCE_TL"")",,,,10-09-2025 17:37:27,10-09-2025 17:37:27,0.001s,PASSED
+company_data = DataUtils.company_data_list(enterprise_account_userdata),,,,10-09-2025 17:37:27,10-09-2025 17:37:27,0.004s,PASSED
+"callTestCase(findTestCase(""Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow""), [:], STOP_ON_FAILURE)",,Login with PIN flow,,10-09-2025 17:37:27,10-09-2025 17:37:44,17.007s,PASSED
+"HomePage.select_account(enterprise_userdata.get(""account_selection""))",,,,10-09-2025 17:37:44,10-09-2025 17:37:53,9.459s,PASSED
+"HomePage.select_sub_account_from_overview_section(enterprise_userdata.get(""sub_account_selection""))",,,,10-09-2025 17:37:53,10-09-2025 17:37:56,3.065s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 17:37:56,10-09-2025 17:38:18,21.913s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""drawdown_amount_t"", ""outstanding_balance_t"", languageMap.get(""DRAWDOWN_AMOUNT""), languageMap.get(""OUTSTANDING_BALANCE""))",,,,10-09-2025 17:38:18,10-09-2025 17:39:06,47.667s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""drawdown_amount_t"", ""outstanding_balance_t"", languageMap.get(""DRAWDOWN_AMOUNT""), languageMap.get(""OUTSTANDING_BALANCE""))",,,,10-09-2025 17:39:06,10-09-2025 17:40:28,1m - 22.303s,WARNING
+"DepositPage.click_toggle_btn(languageMap.get(""SHOW_YESTERDAYS_DETAILS""))",,,,10-09-2025 17:40:28,10-09-2025 17:40:30,1.822s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 17:40:30,10-09-2025 17:40:53,22.479s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""drawdown_amount_t_1"", ""outstanding_balance_t_1"", languageMap.get(""DRAWDOWN_AMOUNT""), languageMap.get(""OUTSTANDING_BALANCE""))",,,,10-09-2025 17:40:53,10-09-2025 17:41:43,50.438s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""drawdown_amount_t_1"", ""outstanding_balance_t_1"", languageMap.get(""DRAWDOWN_AMOUNT""), languageMap.get(""OUTSTANDING_BALANCE""))",,,,10-09-2025 17:41:43,10-09-2025 17:43:07,1m - 24.243s,PASSED
+Start listener action : closeAppAfterEachCase,,,,10-09-2025 17:43:07,10-09-2025 17:43:09,1.277s,PASSED

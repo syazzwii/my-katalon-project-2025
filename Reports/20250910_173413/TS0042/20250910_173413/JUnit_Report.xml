@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS0042" time="156.357" tests="1" failures="0" errors="0">
+   <testsuite name="TS0042" tests="1" failures="0" errors="0" time="156.357" skipped="0" timestamp="2025-09-10T09:34:14.743Z" hostname="muhammadsyazzwii - localhost" id="Test Suites/TS0042">
+      <properties>
+         <property name="deviceName" value="John Weak"/>
+         <property name="devicePlatform" value="iOS"/>
+         <property name="logFolder" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413"/>
+         <property name="logFiles" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/execution0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/console0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/appium_error.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/appium.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/appium-proxy-server.log"/>
+         <property name="attachments" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496904853.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496913140.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496921905.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496954827.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496973575.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757497001101.png"/>
+         <property name="hostName" value="muhammadsyazzwii - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.19.0&quot;,&quot;git-sha&quot;:&quot;c19f08b3e8ea46ba94bd9315c46c0dda10ead31c&quot;,&quot;built&quot;:&quot;2025-06-23 13:04:48 +0000&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="iOS"/>
+         <property name="appiumVersion" value="2.19.0"/>
+         <property name="userFullName" value="katalon test"/>
+         <property name="deviceId" value="00008130-001854493C89001C"/>
+         <property name="deviceName" value="John Weak"/>
+         <property name="deviceOSVersion" value="18.3.2"/>
+         <property name="deviceModel" value="iPhone16,1"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="projectName" value="iOS_TestCases"/>
+         <property name="deviceManufacturer" value="Apple"/>
+      </properties>
+      <testcase name="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0042_verify_loanfinancing_od_for_all_companies_ios" time="156.201" classname="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0042_verify_loanfinancing_od_for_all_companies_ios" status="PASSED">
+         <system-out><![CDATA[10-09-2025T17:34:14 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0042_verify_loanfinancing_od_for_all_companies_ios: Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0042_verify_loanfinancing_od_for_all_companies_ios
+
+10-09-2025T17:34:14 - [TEST_STEP][PASSED] - Start listener action : setupAppBeforeTestCase: Mobile driver instance: IOSDriver:  on IOS (4c424a98-2dc5-42d2-be71-76318392e029)
+
+10-09-2025T17:34:14 - [TEST_STEP][PASSED] - if (PLATFORM_NAME == "Android"): null
+
+10-09-2025T17:34:14 - [TEST_STEP][PASSED] - else if (PLATFORM_NAME == "iOS"): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:34:14 - [TEST_STEP][PASSED] - startApplication(APP_PACKAGE, false): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:34:15 - [MESSAGE][INFO] - Starting application: 'org.convm2e.m2euat'
+
+10-09-2025T17:34:15 - [MESSAGE][INFO] - User set preference: ['deviceId', '00008130-001854493C89001C']
+
+10-09-2025T17:34:25 - [MESSAGE][WARNING] - Failed to start ios_webkit_debug_proxy on default port 27753
+
+10-09-2025T17:34:25 - [MESSAGE][INFO] - Detected NodeJS location: "/opt/homebrew/Cellar/node/24.3.0/bin/node"
+
+10-09-2025T17:34:25 - [MESSAGE][INFO] - PATH: /opt/homebrew/Cellar/node/24.3.0/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin
+
+10-09-2025T17:34:25 - [MESSAGE][INFO] - APPIUM_HOME: /Users/muhammadsyazzwii/.appium
+
+10-09-2025T17:34:25 - [MESSAGE][INFO] - appium outlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/appium.log
+
+10-09-2025T17:34:25 - [MESSAGE][INFO] - appium errlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/appium_error.log
+
+10-09-2025T17:34:26 - [MESSAGE][INFO] - Appium server started on port 51,627
+
+10-09-2025T17:34:39 - [MESSAGE][PASSED] - Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:34:39 - [TEST_STEP][PASSED] - driver = getDriver(): null
+
+10-09-2025T17:34:39 - [TEST_STEP][PASSED] - logInfo("Mobile driver instance: " + driver): Mobile driver instance: IOSDriver:  on IOS (4c424a98-2dc5-42d2-be71-76318392e029)
+
+10-09-2025T17:34:39 - [MESSAGE][INFO] - Mobile driver instance: IOSDriver:  on IOS (4c424a98-2dc5-42d2-be71-76318392e029)
+
+10-09-2025T17:34:39 - [TEST_STEP][PASSED] - enterprise_details = DataUtils.getUserData1("LOANS_FINANCING_OD_MOBILE"): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - languageMap = DataUtils.loadLanguageData(): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - enterprise_userdata = get("COMPANY_DETAILS").get(0): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - enterprise_account_userdata = enterprise_details.get("LOANS_FINANCE_OD"): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - company_data = DataUtils.company_data_list(enterprise_account_userdata): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:34:40 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow: Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - allUsers = DataUtils.getUserRegistration(DATA_FILE_NAME): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - user_details = allUsers.get("USER_3"): null
+
+10-09-2025T17:34:40 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_userId(user_details.get("FULL_USER_ID")): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:34:41 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is present
+
+10-09-2025T17:34:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:41 - [MESSAGE][PASSED] - Text of element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is: 'MY******03 MY000420225 '
+
+10-09-2025T17:34:41 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:42 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:34:42 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_login_with_pin(): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:34:43 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin' is present
+
+10-09-2025T17:34:43 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:44 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:34:44 - [TEST_STEP][PASSED] - EnterPinPage.enter_pin(user_details.get("PIN")): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:45 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+10-09-2025T17:34:46 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:46 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:47 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:47 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:48 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:49 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:49 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:50 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:51 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:51 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:52 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:52 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:52 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:53 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:54 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:34:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:55 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:34:55 - [TEST_STEP][PASSED] - EnterPinPage.tap_keyboard_OK(): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:34:56 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK' is present
+
+10-09-2025T17:34:56 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:34:57 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:34:57 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:34:57 - [TEST_STEP][PASSED] - HomePage.select_account(enterprise_userdata.get("account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:35:01 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:03 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:35:04 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:35:10 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496904853.png]]
+
+10-09-2025T17:35:10 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:35:10 - [TEST_STEP][PASSED] - HomePage.select_sub_account_from_overview_section(enterprise_userdata.get("sub_account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:35:11 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:11 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:11 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:35:13 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:35:13 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496913140.png]]
+
+10-09-2025T17:35:13 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:35:13 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for SYARIKAT IDAMAN SDN.BHD
+
+10-09-2025T17:35:18 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:35:18 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:35:19 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:35:20 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:35:20 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:35:21 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:35:21 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:35:22 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496921905.png]]
+
+10-09-2025T17:35:23 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:35:23 - [MESSAGE][INFO] - companyWiseData = [SYARIKAT IDAMAN SDN.BHD:[[user_id:, password:, corp_id:, user_name:, company_name:SYARIKAT IDAMAN SDN.BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, sub_account_selection:, account_unutilised_od:, consolidated_overdraft_limit:50000000, consolidated_utilised_amount:50613862.11, verify_view_details:Yes, account_name:SYARIKAT IDAMAN SDN.BHD, account_no:514011882214, currency:MYR, overdraft_type:Normal, overdraft_limit:50,000,000.00, utilised_amount:50,613,862.11, null:, :]]]
+
+10-09-2025T17:35:23 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:35:23 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:35:25 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:35:29 - [MESSAGE][INFO] - Verified company 'SYARIKAT IDAMAN SDN.BHD' exists in iOS
+
+10-09-2025T17:35:29 - [MESSAGE][INFO] - Verified 1 Account(s) for SYARIKAT IDAMAN SDN.BHD
+
+10-09-2025T17:35:29 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "overdraft_limit", "utilised_amount", languageMap.get("OVERDRAFT_LIMIT"), languageMap.get("UTILISED_AMOUNT")): Tapped on element ''
+
+10-09-2025T17:35:31 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:35:32 - [MESSAGE][INFO] - Tapped company row: SYARIKAT IDAMAN SDN.BHD 1 Account 
+
+10-09-2025T17:35:36 - [MESSAGE][INFO] - Verified account 'SYARIKAT IDAMAN SDN.BHD' exists in iOS
+
+10-09-2025T17:35:41 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:46 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:35:50 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:35:54 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:35:54 - [MESSAGE][INFO] - Overdraft Limit amount is verified as 50,000,000.00
+
+10-09-2025T17:35:55 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496954827.png]]
+
+10-09-2025T17:35:59 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:36:03 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:36:03 - [MESSAGE][INFO] - Utilised Amount amount is verified as 50,613,862.11
+
+10-09-2025T17:36:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:36:05 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:36:05 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "overdraft_limit", "utilised_amount", languageMap.get("OVERDRAFT_LIMIT"), languageMap.get("UTILISED_AMOUNT")): Utilised Amount amount is verified as 50,613,862.11
+
+10-09-2025T17:36:10 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:36:10 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:36:10 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:36:12 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:36:12 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:36:13 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:36:13 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:36:13 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757496973575.png]]
+
+10-09-2025T17:36:14 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:36:19 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:36:23 - [MESSAGE][INFO] - Verified account 'SYARIKAT IDAMAN SDN.BHD' exists in iOS
+
+10-09-2025T17:36:28 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:36:32 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:36:36 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:36:41 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:36:41 - [MESSAGE][INFO] - Overdraft Limit amount is verified as 50,000,000.00
+
+10-09-2025T17:36:41 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_173413/TS0042/20250910_173413/1757497001101.png]]
+
+10-09-2025T17:36:45 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:36:49 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:36:49 - [MESSAGE][INFO] - Utilised Amount amount is verified as 50,613,862.11
+
+10-09-2025T17:36:49 - [TEST_STEP][PASSED] - Start listener action : closeAppAfterEachCase: Close app successfully
+
+10-09-2025T17:36:49 - [TEST_STEP][PASSED] - closeApplication(): Close app successfully
+
+10-09-2025T17:36:51 - [MESSAGE][PASSED] - Close app successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[10-09-2025T17:34:14 - [TEST_SUITE][PASSED] - TS0042: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

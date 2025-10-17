@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS0041" time="483.18" tests="1" failures="0" errors="0">
+   <testsuite name="TS0041" tests="1" failures="0" errors="0" time="483.18" skipped="0" timestamp="2025-09-10T09:25:56.764Z" hostname="muhammadsyazzwii - localhost" id="Test Suites/TS0041">
+      <properties>
+         <property name="deviceName" value="John Weak"/>
+         <property name="devicePlatform" value="iOS"/>
+         <property name="logFolder" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555"/>
+         <property name="logFiles" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/execution0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/console0.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/appium_error.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/appium.log, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/appium-proxy-server.log"/>
+         <property name="attachments" value="/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496407930.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496416195.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496424962.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496479438.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496515158.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496550763.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496583051.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496618244.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496641557.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496669515.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496685451.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496713373.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496729343.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496757605.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496786796.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496802812.png, /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496830520.png"/>
+         <property name="hostName" value="muhammadsyazzwii - localhost"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="appiumServerStatus" value="{&quot;value&quot;:{&quot;ready&quot;:true,&quot;message&quot;:&quot;The server is ready to accept new connections&quot;,&quot;build&quot;:{&quot;version&quot;:&quot;2.19.0&quot;,&quot;git-sha&quot;:&quot;c19f08b3e8ea46ba94bd9315c46c0dda10ead31c&quot;,&quot;built&quot;:&quot;2025-06-23 13:04:48 +0000&quot;}}}"/>
+         <property name="katalonVersion" value="10.2.3.0"/>
+         <property name="deviceOS" value="iOS"/>
+         <property name="appiumVersion" value="2.19.0"/>
+         <property name="userFullName" value="katalon test"/>
+         <property name="deviceId" value="00008130-001854493C89001C"/>
+         <property name="deviceName" value="John Weak"/>
+         <property name="deviceOSVersion" value="18.3.2"/>
+         <property name="deviceModel" value="iPhone16,1"/>
+         <property name="hostAddress" value="127.0.0.1"/>
+         <property name="projectName" value="iOS_TestCases"/>
+         <property name="deviceManufacturer" value="Apple"/>
+      </properties>
+      <testcase name="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0041_verify_investment_ut_details_ios" time="483.027" classname="Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0041_verify_investment_ut_details_ios" status="PASSED">
+         <system-out><![CDATA[10-09-2025T17:25:56 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0041_verify_investment_ut_details_ios: Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0041_verify_investment_ut_details_ios
+
+10-09-2025T17:25:56 - [TEST_STEP][PASSED] - Start listener action : setupAppBeforeTestCase: Mobile driver instance: IOSDriver:  on IOS (09a02871-b710-4c88-8f8f-2143a7079417)
+
+10-09-2025T17:25:56 - [TEST_STEP][PASSED] - if (PLATFORM_NAME == "Android"): null
+
+10-09-2025T17:25:57 - [TEST_STEP][PASSED] - else if (PLATFORM_NAME == "iOS"): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:25:57 - [TEST_STEP][PASSED] - startApplication(APP_PACKAGE, false): Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:25:57 - [MESSAGE][INFO] - Starting application: 'org.convm2e.m2euat'
+
+10-09-2025T17:25:57 - [MESSAGE][INFO] - User set preference: ['deviceId', '00008130-001854493C89001C']
+
+10-09-2025T17:26:07 - [MESSAGE][WARNING] - Failed to start ios_webkit_debug_proxy on default port 27753
+
+10-09-2025T17:26:07 - [MESSAGE][INFO] - Detected NodeJS location: "/opt/homebrew/Cellar/node/24.3.0/bin/node"
+
+10-09-2025T17:26:07 - [MESSAGE][INFO] - PATH: /opt/homebrew/Cellar/node/24.3.0/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin
+
+10-09-2025T17:26:07 - [MESSAGE][INFO] - APPIUM_HOME: /Users/muhammadsyazzwii/.appium
+
+10-09-2025T17:26:07 - [MESSAGE][INFO] - appium outlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/appium.log
+
+10-09-2025T17:26:07 - [MESSAGE][INFO] - appium errlog: /Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/appium_error.log
+
+10-09-2025T17:26:08 - [MESSAGE][INFO] - Appium server started on port 51,499
+
+10-09-2025T17:26:23 - [MESSAGE][PASSED] - Started application: 'org.convm2e.m2euat'
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - driver = getDriver(): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - logInfo("Mobile driver instance: " + driver): Mobile driver instance: IOSDriver:  on IOS (09a02871-b710-4c88-8f8f-2143a7079417)
+
+10-09-2025T17:26:23 - [MESSAGE][INFO] - Mobile driver instance: IOSDriver:  on IOS (09a02871-b710-4c88-8f8f-2143a7079417)
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - enterprise_details = DataUtils.getUserData1("INVESTMENTS_UT_MOBILE"): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - languageMap = DataUtils.loadLanguageData(): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - enterprise_userdata = get("COMPANY_DETAILS").get(0): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - enterprise_account_userdata = enterprise_details.get("INVESTMENT_UT"): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - company_data = DataUtils.company_data_list(enterprise_account_userdata): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:26:23 - [TEST_CASE][PASSED] - Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow: Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - allUsers = DataUtils.getUserRegistration(DATA_FILE_NAME): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - user_details = allUsers.get("USER_3"): null
+
+10-09-2025T17:26:23 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_userId(user_details.get("FULL_USER_ID")): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:26:24 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is present
+
+10-09-2025T17:26:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:25 - [MESSAGE][PASSED] - Text of element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id' is: 'MY******03 MY000420225 '
+
+10-09-2025T17:26:25 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:26 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/txt_Full_User_Id'
+
+10-09-2025T17:26:26 - [TEST_STEP][PASSED] - SubsequentLoginPage.click_login_with_pin(): Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:26:26 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin' is present
+
+10-09-2025T17:26:26 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:27 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/SubsequentLoginPage/iOS/btn_Login_With_Pin'
+
+10-09-2025T17:26:27 - [TEST_STEP][PASSED] - EnterPinPage.enter_pin(user_details.get("PIN")): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:28 - [MESSAGE][PASSED] - Delayed 1 second(s)
+
+10-09-2025T17:26:29 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:29 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:30 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:31 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:31 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:32 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:32 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:32 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:33 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:34 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:34 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:35 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:36 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:36 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:37 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:37 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit' is present
+
+10-09-2025T17:26:37 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:38 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_Digit'
+
+10-09-2025T17:26:38 - [TEST_STEP][PASSED] - EnterPinPage.tap_keyboard_OK(): Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:26:39 - [MESSAGE][PASSED] - Element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK' is present
+
+10-09-2025T17:26:39 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:40 - [MESSAGE][PASSED] - Tapped on element 'Object Repository/cfo_mobile/May_Release/EnterPinPage/iOS/keypad_OK'
+
+10-09-2025T17:26:40 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow' successfully
+
+10-09-2025T17:26:40 - [TEST_STEP][PASSED] - HomePage.select_account(enterprise_userdata.get("account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:26:45 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:26:46 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:26:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:47 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:26:53 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496407930.png]]
+
+10-09-2025T17:26:53 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:26:53 - [TEST_STEP][PASSED] - HomePage.select_sub_account_from_overview_section(enterprise_userdata.get("sub_account_selection")): The User clicked on the sub account name
+
+10-09-2025T17:26:54 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:26:54 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:26:54 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:26:56 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:26:56 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496416195.png]]
+
+10-09-2025T17:26:56 - [MESSAGE][INFO] - The User clicked on the sub account name
+
+10-09-2025T17:26:56 - [TEST_STEP][PASSED] - AccountManagement.verify_companies_display(company_data, languageMap.get("COMPANY")): Verified 1 Account(s) for XYZ COMPANY SDN BHD
+
+10-09-2025T17:27:01 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:27:01 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:27:02 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:27:03 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:27:03 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:27:04 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:27:04 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:27:05 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496424962.png]]
+
+10-09-2025T17:27:06 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:27:06 - [MESSAGE][INFO] - companyWiseData = [CMS CORP EXT:[[user_id:, password:, corp_id:, user_name:, company_name:CMS CORP EXT, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, verify_view_details:Yes, sub_account_selection:, account_name:CMS CORP T&T @MERCU, account_no:764016020969, market_value:, account_no_of_funds:21, account_market_value:2,507,629,115,116,530,000.00, currency:MYR, total_number_of_funds_t:, consolidated_estimated_market_value_t:, total_number_of_funds_t_1:, consolidated_estimated_market_value_t_1:]], ENG SOON:[[user_id:, password:, corp_id:, user_name:, company_name:ENG SOON, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, verify_view_details:, sub_account_selection:, account_name:ENG SOON, account_no:714011005038, market_value:, account_no_of_funds:7, account_market_value:215,866,371,705,512,000.00, currency:MYR, total_number_of_funds_t:, consolidated_estimated_market_value_t:, total_number_of_funds_t_1:, consolidated_estimated_market_value_t_1:]], IDAMAN SURIA:[[user_id:, password:, corp_id:, user_name:, company_name:IDAMAN SURIA, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, verify_view_details:, sub_account_selection:, account_name:IDAMAN SURIA, account_no:712361050406, market_value:, account_no_of_funds:7, account_market_value:995,734,371,705,512,000, currency:MYR, total_number_of_funds_t:, consolidated_estimated_market_value_t:, total_number_of_funds_t_1:, consolidated_estimated_market_value_t_1:], [user_id:, password:, corp_id:, user_name:, company_name:IDAMAN SURIA, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, verify_view_details:, sub_account_selection:, account_name:IDAMAN SURIA, account_no:762362000270, market_value:, account_no_of_funds:7, account_market_value:1,112,266,371,705,510,000.00, currency:MYR, total_number_of_funds_t:, consolidated_estimated_market_value_t:, total_number_of_funds_t_1:, consolidated_estimated_market_value_t_1:]], XYZ COMPANY SDN BHD:[[user_id:, password:, corp_id:, user_name:, company_name:XYZ COMPANY SDN BHD, child_company:, company_dd_selection:, currency_dd_select:, accounts_list_display:, account_selection:, sub_accounts_list_display:, verify_view_details:, sub_account_selection:, account_name:XYZ COMPANY SDN BHD, account_no:508010000789, market_value:, account_no_of_funds:8, account_market_value:3,072,865,351,993,838,685.00, currency:MYR, total_number_of_funds_t:, consolidated_estimated_market_value_t:, total_number_of_funds_t_1:, consolidated_estimated_market_value_t_1:]]]
+
+10-09-2025T17:27:06 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:27:06 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:27:08 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:27:12 - [MESSAGE][INFO] - Verified company 'CMS CORP EXT' exists in iOS
+
+10-09-2025T17:27:12 - [MESSAGE][INFO] - Verified 1 Account(s) for CMS CORP EXT
+
+10-09-2025T17:27:13 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:27:13 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:27:15 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:27:18 - [MESSAGE][INFO] - Verified company 'ENG SOON' exists in iOS
+
+10-09-2025T17:27:19 - [MESSAGE][INFO] - Verified 1 Account(s) for ENG SOON
+
+10-09-2025T17:27:19 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:27:19 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:27:21 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:27:25 - [MESSAGE][INFO] - Verified company 'IDAMAN SURIA' exists in iOS
+
+10-09-2025T17:27:25 - [MESSAGE][INFO] - Verified 2 Account(s) for IDAMAN SURIA
+
+10-09-2025T17:27:26 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:27:26 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:27:28 - [MESSAGE][PASSED] - Swiped from 196,681 to 196,170
+
+10-09-2025T17:27:31 - [MESSAGE][INFO] - Verified company 'XYZ COMPANY SDN BHD' exists in iOS
+
+10-09-2025T17:27:32 - [MESSAGE][INFO] - Verified 1 Account(s) for XYZ COMPANY SDN BHD
+
+10-09-2025T17:27:32 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details(company_data, "account_no_of_funds", "account_market_value", languageMap.get("NO_OF_FUNDS"), languageMap.get("TOTAL_ESTIMATED_MARKET_VALUE")): Tapped on element ''
+
+10-09-2025T17:27:34 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:27:35 - [MESSAGE][INFO] - Tapped company row: CMS CORP EXT 1 Account 
+
+10-09-2025T17:27:39 - [MESSAGE][INFO] - Verified account 'CMS CORP T&T @MERCU' exists in iOS
+
+10-09-2025T17:27:44 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:27:49 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:27:54 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:27:59 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:31)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:27:59 - [MESSAGE][INFO] - No of Funds amount is verified as 21
+
+10-09-2025T17:27:59 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496479438.png]]
+
+10-09-2025T17:28:04 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:28:07 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:32)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:28:07 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 2,507,629,115,116,530,000.00
+
+10-09-2025T17:28:07 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:28:08 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:28:10 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:28:11 - [MESSAGE][INFO] - Tapped company row: ENG SOON 1 Account 
+
+10-09-2025T17:28:15 - [MESSAGE][INFO] - Verified account 'ENG SOON' exists in iOS
+
+10-09-2025T17:28:19 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:28:24 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:28:29 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:28:35 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:31)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:28:35 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:28:35 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496515158.png]]
+
+10-09-2025T17:28:40 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:28:42 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:32)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:28:42 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 215,866,371,705,512,000.00
+
+10-09-2025T17:28:42 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:28:43 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:28:45 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:28:46 - [MESSAGE][INFO] - Tapped company row: IDAMAN SURIA 2 Accounts 
+
+10-09-2025T17:28:50 - [MESSAGE][INFO] - Verified account 'IDAMAN SURIA' exists in iOS
+
+10-09-2025T17:28:55 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:29:00 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:29:05 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:29:10 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:31)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:29:10 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:29:11 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496550763.png]]
+
+10-09-2025T17:29:16 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:29:18 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:32)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:29:18 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 995,734,371,705,512,000
+
+10-09-2025T17:29:22 - [MESSAGE][INFO] - Verified account 'IDAMAN SURIA' exists in iOS
+
+10-09-2025T17:29:27 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:29:32 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:29:37 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:29:43 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:31)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:29:43 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:29:43 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496583051.png]]
+
+10-09-2025T17:29:48 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:29:50 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:32)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:29:50 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 1,112,266,371,705,510,000.00
+
+10-09-2025T17:29:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:29:51 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:29:53 - [MESSAGE][PASSED] - Delayed 2 second(s)
+
+10-09-2025T17:29:54 - [MESSAGE][INFO] - Tapped company row: XYZ COMPANY SDN BHD 1 Account 
+
+10-09-2025T17:29:58 - [MESSAGE][INFO] - Verified account 'XYZ COMPANY SDN BHD' exists in iOS
+
+10-09-2025T17:30:03 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:30:07 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:30:13 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:30:18 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details(AccountManagement.groovy:31)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:29)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:30:18 - [MESSAGE][INFO] - No of Funds amount is verified as 8
+
+10-09-2025T17:30:18 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496618244.png]]
+
+10-09-2025T17:30:23 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:30:27 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:30:27 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 3,072,865,351,993,838,685.00
+
+10-09-2025T17:30:27 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:30:28 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:30:28 - [TEST_STEP][PASSED] - AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get("COMPANY"), "account_no_of_funds", "account_market_value", languageMap.get("NO_OF_FUNDS"), languageMap.get("TOTAL_ESTIMATED_MARKET_VALUE")): Total Estimated Market Value amount is verified as 3,072,865,351,993,838,685.00
+
+10-09-2025T17:30:33 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:30:34 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:30:34 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:30:35 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:30:35 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:30:41 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:30:41 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:30:41 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496641557.png]]
+
+10-09-2025T17:30:42 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:30:47 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:30:51 - [MESSAGE][INFO] - Verified account 'CMS CORP T&T @MERCU' exists in iOS
+
+10-09-2025T17:30:55 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:30:59 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:31:04 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:31:09 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:287)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:31:09 - [MESSAGE][INFO] - No of Funds amount is verified as 21
+
+10-09-2025T17:31:09 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496669515.png]]
+
+10-09-2025T17:31:14 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:31:17 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:288)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:31:17 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 2,507,629,115,116,530,000.00
+
+10-09-2025T17:31:22 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:31:22 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:31:22 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:31:24 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:31:24 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:31:25 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:31:25 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:31:25 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496685451.png]]
+
+10-09-2025T17:31:26 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:31:31 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:31:35 - [MESSAGE][INFO] - Verified account 'ENG SOON' exists in iOS
+
+10-09-2025T17:31:39 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:31:43 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:31:48 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:31:53 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:287)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:31:53 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:31:53 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496713373.png]]
+
+10-09-2025T17:31:58 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:32:00 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:288)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:32:00 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 215,866,371,705,512,000.00
+
+10-09-2025T17:32:05 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:32:06 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:32:06 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:32:08 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:32:08 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:32:09 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:32:09 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:32:09 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496729343.png]]
+
+10-09-2025T17:32:10 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:32:15 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:32:19 - [MESSAGE][INFO] - Verified account 'IDAMAN SURIA' exists in iOS
+
+10-09-2025T17:32:23 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:32:27 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:32:32 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:32:37 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:287)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:32:37 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:32:37 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496757605.png]]
+
+10-09-2025T17:32:42 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:32:45 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:288)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:32:45 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 995,734,371,705,512,000
+
+10-09-2025T17:32:48 - [MESSAGE][INFO] - Verified account 'IDAMAN SURIA' exists in iOS
+
+10-09-2025T17:32:52 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:32:56 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:33:01 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:33:06 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:287)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:33:06 - [MESSAGE][INFO] - No of Funds amount is verified as 7
+
+10-09-2025T17:33:07 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496786796.png]]
+
+10-09-2025T17:33:12 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:33:14 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_second_detail_as_per_product(AccountManagement.groovy:142)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:288)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:33:14 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 1,112,266,371,705,510,000.00
+
+10-09-2025T17:33:19 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:33:19 - [MESSAGE][PASSED] - Current device physical width is 393
+
+10-09-2025T17:33:20 - [MESSAGE][PASSED] - Current device physical height is 852
+
+10-09-2025T17:33:21 - [MESSAGE][PASSED] - Swiped from 196,426 to 196,0
+
+10-09-2025T17:33:21 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+10-09-2025T17:33:22 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:33:22 - [MESSAGE][INFO] - Clicked company dropdown toggle
+
+10-09-2025T17:33:23 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496802812.png]]
+
+10-09-2025T17:33:24 - [MESSAGE][PASSED] - Tapped on element ''
+
+10-09-2025T17:33:29 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+10-09-2025T17:33:32 - [MESSAGE][INFO] - Verified account 'XYZ COMPANY SDN BHD' exists in iOS
+
+10-09-2025T17:33:36 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:33:40 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:33:45 - [MESSAGE][WARNING] - Object  not found
+
+10-09-2025T17:33:50 - [MESSAGE][WARNING] - Element '' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: Element '' not found
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.stepFailed(MobileKeywordMain.groovy:65)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.doCall(VerifyElementExistKeyword.groovy:48)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword$_verifyElementExist_closure1.call(VerifyElementExistKeyword.groovy)
+	at com.kms.katalon.core.mobile.keyword.internal.MobileKeywordMain.runKeyword(MobileKeywordMain.groovy:30)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.verifyElementExist(VerifyElementExistKeyword.groovy:51)
+	at com.kms.katalon.core.mobile.keyword.builtin.VerifyElementExistKeyword.execute(VerifyElementExistKeyword.groovy:35)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:64)
+	at com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords.verifyElementExist(MobileBuiltInKeywords.groovy:1817)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_the_first_detail_as_per_product(AccountManagement.groovy:127)
+	at com.mb.convergence.cfo.mobile.accountmanagement.AccountManagement.verify_company_account_details_open_tagging_company_selection(AccountManagement.groovy:287)
+	at TC0041_verify_investment_ut_details_ios.run(TC0041_verify_investment_ut_details_ios:31)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:485)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:476)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:455)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:447)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:321)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:160)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:107)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:195)
+	at TempTestSuite1757496355433.run(TempTestSuite1757496355433.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+10-09-2025T17:33:50 - [MESSAGE][INFO] - No of Funds amount is verified as 8
+
+10-09-2025T17:33:50 - [MESSAGE][PASSED] - Screenshot is taken
+[[ATTACHMENT|/Users/muhammadsyazzwii/Katalon Studio/iOS_TestCases/Reports/20250910_172555/TS0041/20250910_172555/1757496830520.png]]
+
+10-09-2025T17:33:54 - [MESSAGE][PASSED] - Element '' is present
+
+10-09-2025T17:33:58 - [MESSAGE][PASSED] - Element '' is exist
+
+10-09-2025T17:33:58 - [MESSAGE][INFO] - Total Estimated Market Value amount is verified as 3,072,865,351,993,838,685.00
+
+10-09-2025T17:33:58 - [TEST_STEP][PASSED] - Start listener action : closeAppAfterEachCase: Close app successfully
+
+10-09-2025T17:33:58 - [TEST_STEP][PASSED] - closeApplication(): Close app successfully
+
+10-09-2025T17:33:59 - [MESSAGE][PASSED] - Close app successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[10-09-2025T17:25:56 - [TEST_SUITE][PASSED] - TS0041: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

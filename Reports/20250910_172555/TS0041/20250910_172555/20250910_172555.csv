@@ -1,0 +1,17 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS0041,,,,10-09-2025 17:25:56,10-09-2025 17:33:59,8m - 3.185s,PASSED
+,,,,,,,
+Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0041_verify_investment_ut_details_ios,,,,10-09-2025 17:25:56,10-09-2025 17:33:59,8m - 3.027s,PASSED
+Start listener action : setupAppBeforeTestCase,,,,10-09-2025 17:25:56,10-09-2025 17:26:23,26.122s,PASSED
+"enterprise_details = DataUtils.getUserData1(""INVESTMENTS_UT_MOBILE"")",,,,10-09-2025 17:26:23,10-09-2025 17:26:23,0.211s,PASSED
+languageMap = DataUtils.loadLanguageData(),,,,10-09-2025 17:26:23,10-09-2025 17:26:23,0.067s,PASSED
+"enterprise_userdata = get(""COMPANY_DETAILS"").get(0)",,,,10-09-2025 17:26:23,10-09-2025 17:26:23,0.001s,PASSED
+"enterprise_account_userdata = enterprise_details.get(""INVESTMENT_UT"")",,,,10-09-2025 17:26:23,10-09-2025 17:26:23,0.001s,PASSED
+company_data = DataUtils.company_data_list(enterprise_account_userdata),,,,10-09-2025 17:26:23,10-09-2025 17:26:23,0.004s,PASSED
+"callTestCase(findTestCase(""Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow""), [:], STOP_ON_FAILURE)",,Login with PIN flow,,10-09-2025 17:26:23,10-09-2025 17:26:40,17.184s,PASSED
+"HomePage.select_account(enterprise_userdata.get(""account_selection""))",,,,10-09-2025 17:26:40,10-09-2025 17:26:53,12.853s,PASSED
+"HomePage.select_sub_account_from_overview_section(enterprise_userdata.get(""sub_account_selection""))",,,,10-09-2025 17:26:53,10-09-2025 17:26:56,3.034s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 17:26:56,10-09-2025 17:27:32,36.101s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""account_no_of_funds"", ""account_market_value"", languageMap.get(""NO_OF_FUNDS""), languageMap.get(""TOTAL_ESTIMATED_MARKET_VALUE""))",,,,10-09-2025 17:27:32,10-09-2025 17:30:28,2m - 56.211s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""account_no_of_funds"", ""account_market_value"", languageMap.get(""NO_OF_FUNDS""), languageMap.get(""TOTAL_ESTIMATED_MARKET_VALUE""))",,,,10-09-2025 17:30:28,10-09-2025 17:33:58,3m - 29.835s,PASSED
+Start listener action : closeAppAfterEachCase,,,,10-09-2025 17:33:58,10-09-2025 17:33:59,1.333s,PASSED

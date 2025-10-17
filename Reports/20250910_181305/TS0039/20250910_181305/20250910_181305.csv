@@ -1,0 +1,21 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS0039,,,,10-09-2025 18:13:06,10-09-2025 18:20:51,7m - 44.936s,FAILED
+,,,,,,,
+Test Cases/CFO/m2e_cfo_mobile_app/Account_Management/TC0039_verify_deposit_ca_for_all_companies_with_T_and_T_1_ios,,,,10-09-2025 18:13:06,10-09-2025 18:20:51,7m - 44.774s,FAILED
+Start listener action : setupAppBeforeTestCase,,,,10-09-2025 18:13:06,10-09-2025 18:13:34,27.156s,PASSED
+"enterprise_details = DataUtils.getUserData1(""ACC_DEPOSIT_CA_MOBILE"")",,,,10-09-2025 18:13:34,10-09-2025 18:13:34,0.284s,PASSED
+languageMap = DataUtils.loadLanguageData(),,,,10-09-2025 18:13:34,10-09-2025 18:13:34,0.046s,PASSED
+"enterprise_userdata = get(""COMPANY_DETAILS"").get(0)",,,,10-09-2025 18:13:34,10-09-2025 18:13:34,0.002s,PASSED
+"enterprise_account_userdata = enterprise_details.get(""DEPOSIT_CA"")",,,,10-09-2025 18:13:34,10-09-2025 18:13:34,0.000s,PASSED
+company_data = DataUtils.company_data_list(enterprise_account_userdata),,,,10-09-2025 18:13:34,10-09-2025 18:13:34,0.004s,PASSED
+"callTestCase(findTestCase(""Test Cases/CFO/m2e_cfo_mobile_app/May_Release/TC0003_login_flow""), [:], STOP_ON_FAILURE)",,Login with PIN flow,,10-09-2025 18:13:34,10-09-2025 18:13:51,16.996s,PASSED
+"HomePage.select_account(enterprise_userdata.get(""account_selection""))",,,,10-09-2025 18:13:51,10-09-2025 18:14:00,9.436s,PASSED
+"HomePage.select_sub_account_from_overview_section(enterprise_userdata.get(""sub_account_selection""))",,,,10-09-2025 18:14:00,10-09-2025 18:14:03,3.053s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 18:14:03,10-09-2025 18:14:30,26.497s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""account_ledger_balance_T"", ""account_available_balance_T"", languageMap.get(""LEDGER_BALANCE""), languageMap.get(""AVAILABLE_BALANCE""))",,,,10-09-2025 18:14:30,10-09-2025 18:15:56,1m - 26.053s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""account_ledger_balance_T"", ""account_available_balance_T"", languageMap.get(""LEDGER_BALANCE""), languageMap.get(""AVAILABLE_BALANCE""))",,,,10-09-2025 18:15:56,10-09-2025 18:17:23,1m - 27.034s,PASSED
+"DepositPage.click_toggle_btn(languageMap.get(""SHOW_YESTERDAYS_DETAILS""))",,,,10-09-2025 18:17:23,10-09-2025 18:17:25,1.941s,PASSED
+"AccountManagement.verify_companies_display(company_data, languageMap.get(""COMPANY""))",,,,10-09-2025 18:17:25,10-09-2025 18:17:50,25.378s,PASSED
+"AccountManagement.verify_company_account_details(company_data, ""account_ledger_balance_T_1"", ""account_available_balance_T_1"", languageMap.get(""LEDGER_BALANCE""), languageMap.get(""AVAILABLE_BALANCE""))",,,,10-09-2025 18:17:50,10-09-2025 18:19:17,1m - 26.978s,PASSED
+"AccountManagement.verify_company_account_details_open_tagging_company_selection(company_data, languageMap.get(""COMPANY""), ""account_ledger_balance_T_1"", ""account_available_balance_T_1"", languageMap.get(""LEDGER_BALANCE""), languageMap.get(""AVAILABLE_BALANCE""))",,,,10-09-2025 18:19:17,10-09-2025 18:20:50,1m - 32.523s,PASSED
+Start listener action : closeAppAfterEachCase,,,,10-09-2025 18:20:50,10-09-2025 18:20:51,1.322s,PASSED
